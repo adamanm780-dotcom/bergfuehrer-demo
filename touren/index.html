@@ -1,0 +1,728 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tourfinder – alle Touren &amp; Termine | Die Bergführer</title>
+<meta name="description" content="Alle geführten Touren, Kurse und Reisen der Bergführer mit freien Terminen auf einen Blick.">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#1D1D1B">
+<link rel="icon" href="/bergfuehrer-demo/img/brand/favicon.png">
+<link rel="preload" href="/bergfuehrer-demo/fonts/barlow-condensed-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/bergfuehrer-demo/fonts/barlow-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/bergfuehrer-demo/css/site.css?v=1">
+
+</head>
+<body class="">
+<a class="sr" href="#main">Zum Inhalt</a>
+<div class="demo"><b>Demo<span class="demo__long">-Relaunch</span> von FlowState</b> · <span class="demo__long">Entwurf, </span>es wird nichts gebucht<span class="demo__long"> · Termine und Inhalte von die-bergfuehrer.de, Stand 07.12.2026</span> · <a href="/bergfuehrer-demo/verbesserungen/">Was ist neu?</a></div>
+<header class="hdr">
+  <div class="wrap">
+    <a class="hdr__logo" href="/bergfuehrer-demo/" aria-label="Die Bergführer – Startseite"><img src="/bergfuehrer-demo/img/brand/logo-light.png" alt="Die Bergführer" width="547" height="122"></a>
+    <nav aria-label="Hauptnavigation"><a href="/bergfuehrer-demo/touren/">Alle Touren</a><a href="/bergfuehrer-demo/touren/?saison=sommer">Sommer</a><a href="/bergfuehrer-demo/touren/?saison=winter">Winter</a><a href="/bergfuehrer-demo/touren/?reise=ausland">Reisen weltweit</a><a href="/bergfuehrer-demo/verbesserungen/">Was ist neu?</a></nav>
+    <a class="hdr__tel" href="tel:+4988416270852"><span>☎</span>08841 627 08 52</a>
+    <a class="btn btn--y btn--sm hdr__cta" href="/bergfuehrer-demo/touren/?frei=1">Termine finden</a>
+    <button class="burger" aria-label="Menü" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+</header>
+<div class="drawer" aria-hidden="true"><a href="/bergfuehrer-demo/touren/">Alle Touren</a><a href="/bergfuehrer-demo/touren/?saison=sommer">Sommer</a><a href="/bergfuehrer-demo/touren/?saison=winter">Winter</a><a href="/bergfuehrer-demo/touren/?reise=ausland">Reisen weltweit</a><a href="/bergfuehrer-demo/verbesserungen/">Was ist neu?</a><a class="btn btn--y" href="/bergfuehrer-demo/touren/?frei=1">Termine finden</a><p class="small" style="margin-top:1.5rem;color:rgba(255,255,255,.7)">Büro Ohlstadt · <a href="tel:+4988416270852">08841 627 08 52</a></p></div>
+<main id="main">
+<section class="fhero on-dark"><div class="ftr__topo" aria-hidden="true"></div><div class="wrap"><span class="mark mark--light">Tourfinder</span><h1 class="d1">Alle Touren.<br>Alle Termine.</h1><p class="lead" style="color:rgba(255,255,255,.85);margin-top:1rem">133 Touren, Kurse und Reisen mit 296 buchbaren Terminen. Filtere nach Monat und freien Plätzen. Jede Karte zeigt den nächsten echten Termin.</p></div></section>
+<div class="wrap finder">
+<aside class="filters" aria-label="Filter">
+  <div class="fgroup"><h4>Saison</h4><div class="chips"><button type="button" class="chip" data-f="saison" data-v="" aria-pressed="true">Alle</button><button type="button" class="chip" data-f="saison" data-v="sommer" aria-pressed="false">Sommer</button><button type="button" class="chip" data-f="saison" data-v="winter" aria-pressed="false">Winter</button></div></div>
+  <div class="fgroup"><h4>Art</h4><div class="chips"><button type="button" class="chip" data-f="kat" data-v="Alpenüberquerung" aria-pressed="false">Alpenüberquerung <b>15</b></button><button type="button" class="chip" data-f="kat" data-v="Wandern" aria-pressed="false">Wandern <b>12</b></button><button type="button" class="chip" data-f="kat" data-v="Hüttentouren" aria-pressed="false">Hüttentouren <b>4</b></button><button type="button" class="chip" data-f="kat" data-v="Trekking" aria-pressed="false">Trekking <b>7</b></button><button type="button" class="chip" data-f="kat" data-v="Zugspitze" aria-pressed="false">Zugspitze <b>11</b></button><button type="button" class="chip" data-f="kat" data-v="Klettersteig" aria-pressed="false">Klettersteig <b>7</b></button><button type="button" class="chip" data-f="kat" data-v="Klettern" aria-pressed="false">Klettern <b>17</b></button><button type="button" class="chip" data-f="kat" data-v="Hochtouren" aria-pressed="false">Hochtouren <b>6</b></button><button type="button" class="chip" data-f="kat" data-v="Führungen" aria-pressed="false">Führungen <b>4</b></button><button type="button" class="chip" data-f="kat" data-v="Skitouren" aria-pressed="false">Skitouren <b>28</b></button><button type="button" class="chip" data-f="kat" data-v="Skitourenreisen" aria-pressed="false">Skitourenreisen <b>4</b></button><button type="button" class="chip" data-f="kat" data-v="Lawinenkurs" aria-pressed="false">Lawinenkurs <b>4</b></button><button type="button" class="chip" data-f="kat" data-v="Freeride" aria-pressed="false">Freeride <b>4</b></button><button type="button" class="chip" data-f="kat" data-v="Eisklettern" aria-pressed="false">Eisklettern <b>6</b></button><button type="button" class="chip" data-f="kat" data-v="Schneeschuh" aria-pressed="false">Schneeschuh <b>3</b></button><button type="button" class="chip" data-f="kat" data-v="Winterbergsteigen" aria-pressed="false">Winterbergsteigen <b>1</b></button></div></div>
+  <div class="fgroup"><h4>Monat</h4><label class="sr" for="f-monat">Monat</label><select id="f-monat" data-f="monat"><option value="">Jeder Monat</option><option value="2026-12">Dezember 2026</option><option value="2027-01">Januar 2027</option><option value="2027-02">Februar 2027</option><option value="2027-03">März 2027</option><option value="2027-04">April 2027</option><option value="2027-05">Mai 2027</option><option value="2027-06">Juni 2027</option><option value="2027-07">Juli 2027</option><option value="2027-08">August 2027</option><option value="2027-09">September 2027</option><option value="2027-10">Oktober 2027</option><option value="2027-11">November 2027</option></select></div>
+  <div class="fgroup"><h4>Dauer</h4><div class="chips"><button type="button" class="chip" data-f="dauer" data-v="1" aria-pressed="false">1 Tag</button><button type="button" class="chip" data-f="dauer" data-v="2-3" aria-pressed="false">2–3 Tage</button><button type="button" class="chip" data-f="dauer" data-v="4-7" aria-pressed="false">4–7 Tage</button><button type="button" class="chip" data-f="dauer" data-v="8-99" aria-pressed="false">8+ Tage</button></div></div>
+  <div class="fgroup"><h4>Technik höchstens</h4><div class="chips"><button type="button" class="chip" data-f="schwer" data-v="1" aria-pressed="false"><span class="peaks" role="img" aria-label="bis 1 von 5"><i class="on"></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i></span></button><button type="button" class="chip" data-f="schwer" data-v="2" aria-pressed="false"><span class="peaks" role="img" aria-label="bis 2 von 5"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></span></button><button type="button" class="chip" data-f="schwer" data-v="3" aria-pressed="false"><span class="peaks" role="img" aria-label="bis 3 von 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span></button><button type="button" class="chip" data-f="schwer" data-v="4" aria-pressed="false"><span class="peaks" role="img" aria-label="bis 4 von 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span></button><button type="button" class="chip" data-f="schwer" data-v="5" aria-pressed="false"><span class="peaks" role="img" aria-label="bis 5 von 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></button></div></div>
+  <div class="fgroup"><h4>Reiseziel</h4><div class="chips"><button type="button" class="chip" data-f="reise" data-v="" aria-pressed="true">Alle</button><button type="button" class="chip" data-f="reise" data-v="alpen" aria-pressed="false">Alpen</button><button type="button" class="chip" data-f="reise" data-v="ausland" aria-pressed="false">Weltweit</button></div></div>
+  <label class="toggle"><input type="checkbox" data-f="frei"> Nur mit freien Plätzen</label>
+  <button type="button" class="btn btn--ghost btn--sm" data-reset>Filter zurücksetzen</button>
+  <button type="button" class="btn btn--y fclose" data-fclose>Ergebnisse zeigen</button>
+</aside>
+<div>
+  <div class="fbar"><span class="fbar__count" aria-live="polite"><span data-count>133</span> Touren</span><div style="display:flex;gap:.6rem;align-items:center"><button type="button" class="btn btn--ghost btn--sm fopen" data-fopen>Filter</button><label class="sr" for="f-sort">Sortierung</label><select id="f-sort" data-sort><option value="next">Nächster Termin</option><option value="price">Preis aufsteigend</option><option value="-price">Preis absteigend</option><option value="days">Dauer</option></select></div></div>
+  <div class="cards" data-results><a class="card" href="/bergfuehrer-demo/touren/vorbereitungskurs-alpenueberquerung-online-webinar/" data-reveal>
+  <div class="card__img"><img src="/bergfuehrer-demo/img/t/vorbereitungskurs-alpenueberquerung-online-webinar-0s.webp" alt="" loading="lazy" width="760" height="570"><span class="card__tag">Alpenüberquerung</span></div>
+  <div class="card__body"><h3>Vorbereitungskurs Alpenüberquerung Online Webinar</h3>
+    <div class="card__meta"><span>1 Tag</span><span>Deutschland</span></div>
+    <div class="card__foot"><div class="card__next">Nächster Termin<b>09.12.2026</b><span class='muted small'>+ 6 weitere Termine</span><br><span class="seat">20 Plätze frei</span></div><div class="price"><small>ab</small>20 €</div></div>
+  </div></a><a class="card" href="/bergfuehrer-demo/touren/kletter-sturztraining-sicherungstechnik/" data-reveal>
+  <div class="card__img"><img src="/bergfuehrer-demo/img/t/kletter-sturztraining-sicherungstechnik-0s.webp" alt="" loading="lazy" width="760" height="570"><span class="card__tag">Klettern</span></div>
+  <div class="card__body"><h3>Kletterkurs Sturztraining &amp; Sicherungstechnik</h3>
+    <div class="card__meta"><span>1 Tag</span><span>Deutschland</span><span><span class="peaks" role="img" aria-label="Schwierigkeit 1 von 5"><i class="on"></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i></span></span></div>
+    <div class="card__foot"><div class="card__next">Nächster Termin<b>11.12.2026</b><span class='muted small'>+ 5 weitere Termine</span><br><span class="seat">6 Plätze frei</span></div><div class="price"><small>ab</small>89 €</div></div>
+  </div></a><a class="card" href="/bergfuehrer-demo/touren/kletterkurs-einsteiger-halle/" data-reveal>
+  <div class="card__img"><img src="/bergfuehrer-demo/img/t/kletterkurs-einsteiger-halle-0s.webp" alt="" loading="lazy" width="760" height="570"><span class="card__tag">Klettern</span></div>
+  <div class="card__body"><h3>Kletterkurs für Anfänger in Bad Tölz – Klettern und Sichern an einem Tag lernen</h3>
+    <div class="card__meta"><span>1 Tag</span><span>Deutschland</span><span><span class="peaks" role="img" aria-label="Schwierigkeit 1 von 5"><i class="on"></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i></span></span></div>
+    <div class="card__foot"><div class="card__next">Nächster Termin<b>11.12.2026</b><span class='muted small'>+ 5 weitere Termine</span><br><span class="seat">6 Plätze frei</span></div><div class="price"><small>ab</small>98 €</div></div>
+  </div></a><a class="card" href="/bergfuehrer-demo/touren/drytooling-tageskurs-einsteiger-ohlstadt/" data-reveal>
+  <div class="card__img"><img src="/bergfuehrer-demo/img/t/drytooling-tageskurs-einsteiger-ohlstadt-0s.webp" alt="" loading="lazy" width="760" height="570"><span class="card__tag">Eisklettern</span></div>
+  <div class="card__body"><h3>Drytooling Tageskurs in Ohlstadt – Mixedklettern mit Eisgeräten</h3>
+    <div class="card__meta"><span>1 Tag</span><span>Deutschland</span><span><span class="peaks" role="img" aria-label="Schwierigkeit 2 von 5"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></span></span></div>
+    <div class="card__foot"><div class="card__next">Nächster Termin<b>12.12.2026</b><span class='muted small'>+ 5 weitere Termine</span><br><span class="seat">6 Plätze frei</span></div><div class="price"><small>ab</small>129 €</div></div>
+  </div></a><a class="card" href="/bergfuehrer-demo/touren/drytooling-mixedklettern-kurs/" data-reveal>
+  <div class="card__img"><img src="/bergfuehrer-demo/img/t/drytooling-mixedklettern-kurs-0s.webp" alt="" loading="lazy" width="760" height="570"><span class="card__tag">Eisklettern</span></div>
+  <div class="card__body"><h3>Drytooling &amp; Mixed-Kletterkurs in Ohlstadt</h3>
+    <div class="card__meta"><span>2 Tage</span><span>Deutschland</span><span><span class="peaks" role="img" aria-label="Schwierigkeit 2 von 5"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></span></span></div>
+    <div class="card__foot"><div class="card__next">Nächster Termin<b>16.12.2026</b><span class="seat">4 Plätze frei</span></div><div class="price"><small>ab</small>430 €</div></div>
+  </div></a><a class="card" href="/bergfuehrer-demo/touren/lvs-kurs-lawinentraining-garmisch/" data-reveal>
+  <div class="card__img"><img src="/bergfuehrer-demo/img/t/lvs-kurs-lawinentraining-garmisch-0s.webp" alt="" loading="lazy" width="760" height="570"><span class="card__tag">Lawinenkurs</span></div>
+  <div class="card__body"><h3>LVS-Kurs &amp; Lawinentraining in Garmisch-Partenkirchen</h3>
+    <div class="card__meta"><span>1 Tag</span><span>Deutschland</span><span><span class="peaks" role="img" aria-label="Schwierigkeit 1 von 5"><i class="on"></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i></span></span></div>
+    <div class="card__foot"><div class="card__next">Nächster Termin<b>19.12.2026</b><span class='muted small'>+ 6 weitere Termine</span><br><span class="seat">4 Plätze frei</span></div><div class="price"><small>ab</small>98 €</div></div>
+  </div></a><a class="card" href="/bergfuehrer-demo/touren/freeridekurs-einsteiger/" data-reveal>
+  <div class="card__img"><img src="/bergfuehrer-demo/img/t/freeridekurs-einsteiger-0s.webp" alt="" loading="lazy" width="760" height="570"><span class="card__tag">Freeride</span></div>
+  <div class="card__body"><h3>Tiefschnee- und Freeridekurs an der Zugspitze – Garmisch</h3>
+    <div class="card__meta"><span>1 Tag</span><span>Deutschland</span><span><span class="peaks" role="img" aria-label="Schwierigkeit 1 von 5"><i class="on"></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i></span></span></div>
+    <div class="card__foot"><div class="card__next">Nächster Termin<b>03.01.2027</b><span class='muted small'>+ 5 weitere Termine</span><br><span class="seat">6 Plätze frei</span></div><div class="price"><small>ab</small>149 €</div></div>
+  </div></a><a class="card" href="/bergfuehrer-demo/touren/lawinenkurs-skitourenkurs-garmisch/" data-reveal>
+  <div class="card__img"><img src="/bergfuehrer-demo/img/t/lawinenkurs-skitourenkurs-garmisch-0s.webp" alt="" loading="lazy" width="760" height="570"><span class="card__tag">Lawinenkurs</span></div>
+  <div class="card__body"><h3>Intensiver Lawinenkurs in Garmisch – 2 Tage</h3>
+    <div class="card__meta"><span>2 Tage</span><span>Deutschland</span><span><span class="peaks" role="img" aria-label="Schwierigkeit 1 von 5"><i class="on"></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i></span></span></div>
+    <div class="card__foot"><div class="card__next">Nächster Termin<b>06.01.2027</b><span class='muted small'>+ 3 weitere Termine</span><br><span class="seat">4 Plätze frei</span></div><div class="price"><small>ab</small>248 €</div></div>
+  </div></a><a class="card" href="/bergfuehrer-demo/touren/skitouren-skitourenkurs-einsteiger/" data-reveal>
+  <div class="card__img"><img src="/bergfuehrer-demo/img/t/skitouren-skitourenkurs-einsteiger-0s.webp" alt="" loading="lazy" width="760" height="570"><span class="card__tag">Skitouren</span></div>
+  <div class="card__body"><h3>Skitourenlehrpfad &amp; Pistenskitour für Einsteiger</h3>
+    <div class="card__meta"><span>1 Tag</span><span>Deutschland</span></div>
+    <div class="card__foot"><div class="card__next">Nächster Termin<b>06.01.2027</b><span class='muted small'>+ 6 weitere Termine</span><br><span class="seat">8 Plätze frei</span></div><div class="price"><small>ab</small>89 €</div></div>
+  </div></a><a class="card" href="/bergfuehrer-demo/touren/lawinenkurs-fortgeschrittene/" data-reveal>
+  <div class="card__img"><img src="/bergfuehrer-demo/img/t/lawinenkurs-fortgeschrittene-0s.webp" alt="" loading="lazy" width="760" height="570"><span class="card__tag">Lawinenkurs</span></div>
+  <div class="card__body"><h3>Lawinenkurs für Fortgeschrittene</h3>
+    <div class="card__meta"><span>3 Tage</span><span>Deutschland</span><span><span class="peaks" role="img" aria-label="Schwierigkeit 2 von 5"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></span></span></div>
+    <div class="card__foot"><div class="card__next">Nächster Termin<b>08.01.2027</b><span class='muted small'>+ 1 weitere Termine</span><br><span class="seat">4 Plätze frei</span></div><div class="price"><small>ab</small>398 €</div></div>
+  </div></a><a class="card" href="/bergfuehrer-demo/touren/aufbau-tiefschneekurs-zugspitz-2-tage/" data-reveal>
+  <div class="card__img"><img src="/bergfuehrer-demo/img/t/basis-tiefschneekurs-zugspitz-0s.webp" alt="" loading="lazy" width="760" height="570"><span class="card__tag">Freeride</span></div>
+  <div class="card__body"><h3>Aufbau-Tiefschneekurs – Freeriden im Zugspitzgebiet (2 Tage)</h3>
+    <div class="card__meta"><span>2 Tage</span><span>Deutschland</span><span><span class="peaks" role="img" aria-label="Schwierigkeit 2 von 5"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></span></span></div>
+    <div class="card__foot"><div class="card__next">Nächster Termin<b>09.01.2027</b><span class='muted small'>+ 2 weitere Termine</span><br><span class="seat">6 Plätze frei</span></div><div class="price"><small>ab</small>258 €</div></div>
+  </div></a><a class="card" href="/bergfuehrer-demo/touren/basis-tiefschneekurs-zugspitz/" data-reveal>
+  <div class="card__img"><img src="/bergfuehrer-demo/img/t/basis-tiefschneekurs-zugspitz-0s.webp" alt="" loading="lazy" width="760" height="570"><span class="card__tag">Freeride</span></div>
+  <div class="card__body"><h3>Basis Tiefschneekurs – Freeriden auf der Zugspitze</h3>
+    <div class="card__meta"><span>2 Tage</span><span>Deutschland</span><span><span class="peaks" role="img" aria-label="Schwierigkeit 1 von 5"><i class="on"></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i></span></span></div>
+    <div class="card__foot"><div class="card__next">Nächster Termin<b>09.01.2027</b><span class='muted small'>+ 4 weitere Termine</span><br><span class="seat">6 Plätze frei</span></div><div class="price"><small>ab</small>258 €</div></div>
+  </div></a><a class="card" href="/bergfuehrer-demo/touren/eisklettern-kurs/" data-reveal>
+  <div class="card__img"><img src="/bergfuehrer-demo/img/t/eisklettern-kurs-0s.webp" alt="" loading="lazy" width="760" height="570"><span class="card__tag">Eisklettern</span></div>
+  <div class="card__body"><h3>Eiskletterkurs für Einsteiger im Sellrain</h3>
+    <div class="card__meta"><span>2 Tage</span><span>Österreich</span><span><span class="peaks" role="img" aria-label="Schwierigkeit 2 von 5"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></span></span></div>
+    <div class="card__foot"><div class="card__next">Nächster Termin<b>09.01.2027</b><span class='muted small'>+ 2 weitere Termine</span><br><span class="seat seat--few">Nur noch 2 Plätze</span></div><div class="price"><small>ab</small>298 €</div></div>
+  </div></a><a class="card" href="/bergfuehrer-demo/touren/schneeschuhwandern-bayern-schneeschuhtour/" data-reveal>
+  <div class="card__img"><img src="/bergfuehrer-demo/img/t/schneeschuhwandern-bayern-schneeschuhtour-0s.webp" alt="" loading="lazy" width="760" height="570"><span class="card__tag">Schneeschuh</span></div>
+  <div class="card__body"><h3>Schneeschuhwanderung – geführte Tagestour</h3>
+    <div class="card__meta"><span>1 Tag</span><span>Deutschland</span><span><span class="peaks" role="img" aria-label="Schwierigkeit 1 von 5"><i class="on"></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i></span></span></div>
+    <div class="card__foot"><div class="card__next">Nächster Termin<b>10.01.2027</b><span class='muted small'>+ 3 weitere Termine</span><br><span class="seat">7 Plätze frei</span></div><div class="price"><small>ab</small>65 €</div></div>
+  </div></a><a class="card" href="/bergfuehrer-demo/touren/eiskletterkurs/" data-reveal>
+  <div class="card__img"><img src="/bergfuehrer-demo/img/t/eiskletterkurs-0s.webp" alt="" loading="lazy" width="760" height="570"><span class="card__tag">Eisklettern</span></div>
+  <div class="card__body"><h3>Eiskletterschnupperkurs für Einsteiger: 1 Tag im Pitztal</h3>
+    <div class="card__meta"><span>1 Tag</span><span>Österreich</span><span><span class="peaks" role="img" aria-label="Schwierigkeit 2 von 5"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></span></span></div>
+    <div class="card__foot"><div class="card__next">Nächster Termin<b>16.01.2027</b><span class='muted small'>+ 6 weitere Termine</span><br><span class="seat seat--few">Nur noch 2 Plätze</span></div><div class="price"><small>ab</small>149 €</div></div>
+  </div></a><a class="card" href="/bergfuehrer-demo/touren/skitourenkurs-einsteiger-skitouren-garmisch/" data-reveal>
+  <div class="card__img"><img src="/bergfuehrer-demo/img/t/skitourenkurs-einsteiger-skitouren-garmisch-0s.webp" alt="" loading="lazy" width="760" height="570"><span class="card__tag">Skitouren</span></div>
+  <div class="card__body"><h3>Skitourenkurs &amp; Skitouren-Führungen für Einsteiger in der Region Garmisch</h3>
+    <div class="card__meta"><span>2 Tage</span><span>Deutschland</span><span><span class="peaks" role="img" aria-label="Schwierigkeit 1 von 5"><i class="on"></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i></span></span></div>
+    <div class="card__foot"><div class="card__next">Nächster Termin<b>16.01.2027</b><span class='muted small'>+ 1 weitere Termine</span><br><span class="seat">4 Plätze frei</span></div><div class="price"><small>ab</small>248 €</div></div>
+  </div></a><a class="card" href="/bergfuehrer-demo/touren/gefuehrte-skitour/" data-reveal>
+  <div class="card__img"><img src="/bergfuehrer-demo/img/t/gefuehrte-skitour-0s.webp" alt="" loading="lazy" width="760" height="570"><span class="card__tag">Skitouren</span></div>
+  <div class="card__body"><h3>Geführte Skitour für Einsteiger – ein unvergessliches Gipfelerlebnis</h3>
+    <div class="card__meta"><span>1 Tag</span><span>Deutschland</span><span><span class="peaks" role="img" aria-label="Schwierigkeit 2 von 5"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></span></span></div>
+    <div class="card__foot"><div class="card__next">Nächster Termin<b>17.01.2027</b><span class='muted small'>+ 5 weitere Termine</span><br><span class="seat">6 Plätze frei</span></div><div class="price"><small>ab</small>139 €</div></div>
+  </div></a><a class="card" href="/bergfuehrer-demo/touren/skitouren-basiskurs-garmisch-einsteiger/" data-reveal>
+  <div class="card__img"><img src="/bergfuehrer-demo/img/t/skitouren-basiskurs-garmisch-einsteiger-0s.webp" alt="" loading="lazy" width="760" height="570"><span class="card__tag">Skitouren</span></div>
+  <div class="card__body"><h3>Skitouren-Basiskurs Einsteiger Garmisch</h3>
+    <div class="card__meta"><span>4 Tage</span><span>Deutschland</span><span><span class="peaks" role="img" aria-label="Schwierigkeit 1 von 5"><i class="on"></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i></span></span></div>
+    <div class="card__foot"><div class="card__next">Nächster Termin<b>21.01.2027</b><span class='muted small'>+ 2 weitere Termine</span><br><span class="seat">6 Plätze frei</span></div><div class="price"><small>ab</small>649 €</div></div>
+  </div></a><a class="card" href="/bergfuehrer-demo/touren/skitouren-alpbachtal/" data-reveal>
+  <div class="card__img"><img src="/bergfuehrer-demo/img/t/skitouren-alpbachtal-0s.webp" alt="" loading="lazy" width="760" height="570"><span class="card__tag">Skitouren</span></div>
+  <div class="card__body"><h3>Genuss-Skitouren im Alpbachtal-Tirol</h3>
+    <div class="card__meta"><span>4 Tage</span><span>Österreich</span><span><span class="peaks" role="img" aria-label="Schwierigkeit 2 von 5"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></span></span></div>
+    <div class="card__foot"><div class="card__next">Nächster Termin<b>28.01.2027</b><span class="seat">5 Plätze frei</span></div><div class="price"><small>ab</small>1.099 €</div></div>
+  </div></a><a class="card" href="/bergfuehrer-demo/touren/skitouren-wochenende-einsteiger/" data-reveal>
+  <div class="card__img"><img src="/bergfuehrer-demo/img/t/skitouren-wochenende-einsteiger-0s.webp" alt="" loading="lazy" width="760" height="570"><span class="card__tag">Skitouren</span></div>
+  <div class="card__body"><h3>Skitourenkurs für Einsteiger – 2 Tage</h3>
+    <div class="card__meta"><span>2 Tage</span><span>Deutschland</span><span><span class="peaks" role="img" aria-label="Schwierigkeit 1 von 5"><i class="on"></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i></span></span></div>
+    <div class="card__foot"><div class="card__next">Nächster Termin<b>30.01.2027</b><span class='muted small'>+ 3 weitere Termine</span><br><span class="seat">8 Plätze frei</span></div><div class="price"><small>ab</small>248 €</div></div>
+  </div></a><a class="card" href="/bergfuehrer-demo/touren/eisklettern-eiskletterbasiskurs-pitztal/" data-reveal>
+  <div class="card__img"><img src="/bergfuehrer-demo/img/t/eisklettern-eiskletterbasiskurs-pitztal-0s.webp" alt="" loading="lazy" width="760" height="570"><span class="card__tag">Eisklettern</span></div>
+  <div class="card__body"><h3>Eiskletterbasiskurs im Pitztal</h3>
+    <div class="card__meta"><span>3 Tage</span><span>Österreich</span><span><span class="peaks" role="img" aria-label="Schwierigkeit 2 von 5"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></span></span></div>
+    <div class="card__foot"><div class="card__next">Nächster Termin<b>05.02.2027</b><span class='muted small'>+ 4 weitere Termine</span><br><span class="seat">5 Plätze frei</span></div><div class="price"><small>ab</small>390 €</div></div>
+  </div></a><a class="card" href="/bergfuehrer-demo/touren/skitour-hohe-tatra-slowakei/" data-reveal>
+  <div class="card__img"><img src="/bergfuehrer-demo/img/t/skitour-hohe-tatra-slowakei-0s.webp" alt="" loading="lazy" width="760" height="570"><span class="card__tag">Zugspitze</span></div>
+  <div class="card__body"><h3>Skitouren in der Hohen Tatra – Slowakei</h3>
+    <div class="card__meta"><span>7 Tage</span><span>Hohe Tatra</span><span><span class="peaks" role="img" aria-label="Schwierigkeit 4 von 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span></span></div>
+    <div class="card__foot"><div class="card__next">Nächster Termin<b>20.02.2027</b><span class="seat">7 Plätze frei</span></div><div class="price"><small>ab</small>1.890 €</div></div>
+  </div></a><a class="card" href="/bergfuehrer-demo/touren/skitouren-spanische-pyrenaeen/" data-reveal>
+  <div class="card__img"><img src="/bergfuehrer-demo/img/t/skitouren-spanische-pyrenaeen-0s.webp" alt="" loading="lazy" width="760" height="570"><span class="card__tag">Skitourenreisen</span></div>
+  <div class="card__body"><h3>Skitouren in den spanischen Pyrenäen</h3>
+    <div class="card__meta"><span>8 Tage</span><span>Spanien</span><span><span class="peaks" role="img" aria-label="Schwierigkeit 3 von 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span></span></div>
+    <div class="card__foot"><div class="card__next">Nächster Termin<b>20.02.2027</b><span class="seat">7 Plätze frei</span></div><div class="price"><small>ab</small>2.109 €</div></div>
+  </div></a><a class="card" href="/bergfuehrer-demo/touren/skitouren-tuerkei-taurus-aladaglar/" data-reveal>
+  <div class="card__img"><img src="/bergfuehrer-demo/img/t/skitouren-tuerkei-taurus-aladaglar-0s.webp" alt="" loading="lazy" width="760" height="570"><span class="card__tag">Skitouren</span></div>
+  <div class="card__body"><h3>Skitouren Zentralanatoliens Aladaglar Gebirge Türkei</h3>
+    <div class="card__meta"><span>8 Tage</span><span>Kayseri</span><span><span class="peaks" role="img" aria-label="Schwierigkeit 4 von 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span></span></div>
+    <div class="card__foot"><div class="card__next">Nächster Termin<b>20.02.2027</b><span class="seat">8 Plätze frei</span></div><div class="price"><small>ab</small>2.199 €</div></div>
+  </div></a><a class="card" href="/bergfuehrer-demo/touren/skitouren-griechenland-kreta/" data-reveal>
+  <div class="card__img"><img src="/bergfuehrer-demo/img/t/skitouren-griechenland-kreta-0s.webp" alt="" loading="lazy" width="760" height="570"><span class="card__tag">Skitouren</span></div>
+  <div class="card__body"><h3>Skitouren auf der Insel Kreta – Griechenland</h3>
+    <div class="card__meta"><span>7 Tage</span><span>Griechenland</span><span><span class="peaks" role="img" aria-label="Schwierigkeit 3 von 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span></span></div>
+    <div class="card__foot"><div class="card__next">Nächster Termin<b>21.02.2027</b><span class='muted small'>+ 1 weitere Termine</span><br><span class="seat">5 Plätze frei</span></div><div class="price"><small>ab</small>1.589 €</div></div>
+  </div></a><a class="card" href="/bergfuehrer-demo/touren/skitransalp-skidurchquerung-garmisch-meran/" data-reveal>
+  <div class="card__img"><img src="/bergfuehrer-demo/img/t/skitransalp-skidurchquerung-garmisch-meran-0s.webp" alt="" loading="lazy" width="760" height="570"><span class="card__tag">Skitouren</span></div>
+  <div class="card__body"><h3>Ski-Transalp Garmisch-Meran</h3>
+    <div class="card__meta"><span>4 Tage</span><span>Deutschland</span><span><span class="peaks" role="img" aria-label="Schwierigkeit 4 von 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span></span></div>
+    <div class="card__foot"><div class="card__next">Nächster Termin<b>25.02.2027</b><span class='muted small'>+ 2 weitere Termine</span><br><span class="seat seat--few">Nur noch 1 Platz</span></div><div class="price"><small>ab</small>1.199 €</div></div>
+  </div></a><a class="card" href="/bergfuehrer-demo/touren/skitouren-kackar-tuerkei/" data-reveal>
+  <div class="card__img"><img src="/bergfuehrer-demo/img/t/skitouren-kackar-tuerkei-0s.webp" alt="" loading="lazy" width="760" height="570"><span class="card__tag">Skitourenreisen</span></div>
+  <div class="card__body"><h3>Skitouren im Kackar Gebirge in Nordost-Anatolien – Türkei</h3>
+    <div class="card__meta"><span>8 Tage</span><span>Türkei</span><span><span class="peaks" role="img" aria-label="Schwierigkeit 3 von 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span></span></div>
+    <div class="card__foot"><div class="card__next">Nächster Termin<b>27.02.2027</b><span class="seat seat--few">Nur noch 2 Plätze</span></div><div class="price"><small>ab</small>2.399 €</div></div>
+  </div></a><a class="card" href="/bergfuehrer-demo/touren/skitouren-livigno/" data-reveal>
+  <div class="card__img"><img src="/bergfuehrer-demo/img/t/skitouren-livigno-0s.webp" alt="" loading="lazy" width="760" height="570"><span class="card__tag">Skitouren</span></div>
+  <div class="card__body"><h3>Skitouren Livigno</h3>
+    <div class="card__meta"><span>6 Tage</span><span>Italien</span><span><span class="peaks" role="img" aria-label="Schwierigkeit 2 von 5"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></span></span></div>
+    <div class="card__foot"><div class="card__next">Nächster Termin<b>27.02.2027</b><span class="seat">5 Plätze frei</span></div><div class="price"><small>ab</small>1.999 €</div></div>
+  </div></a><a class="card" href="/bergfuehrer-demo/touren/skitouren-kurs/" data-reveal>
+  <div class="card__img"><img src="/bergfuehrer-demo/img/t/skitouren-kurs-0s.webp" alt="" loading="lazy" width="760" height="570"><span class="card__tag">Skitouren</span></div>
+  <div class="card__body"><h3>Skitourentage im Sellrain Tirol</h3>
+    <div class="card__meta"><span>4 Tage</span><span>Österreich</span><span><span class="peaks" role="img" aria-label="Schwierigkeit 3 von 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span></span></div>
+    <div class="card__foot"><div class="card__next">Nächster Termin<b>04.03.2027</b><span class='muted small'>+ 1 weitere Termine</span><br><span class="seat">6 Plätze frei</span></div><div class="price"><small>ab</small>528 €</div></div>
+  </div></a><a class="card" href="/bergfuehrer-demo/touren/skihochtour-wildspitze-3/" data-reveal>
+  <div class="card__img"><img src="/bergfuehrer-demo/img/t/skihochtour-wildspitze-3-0s.webp" alt="" loading="lazy" width="760" height="570"><span class="card__tag">Skitouren</span></div>
+  <div class="card__body"><h3>Skihochtour Wildspitze im Pitztal</h3>
+    <div class="card__meta"><span>3 Tage</span><span>Österreich</span><span><span class="peaks" role="img" aria-label="Schwierigkeit 4 von 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span></span></div>
+    <div class="card__foot"><div class="card__next">Nächster Termin<b>05.03.2027</b><span class='muted small'>+ 3 weitere Termine</span><br><span class="seat">6 Plätze frei</span></div><div class="price"><small>ab</small>498 €</div></div>
+  </div></a><a class="card" href="/bergfuehrer-demo/touren/skitouren-finnmark-seiland-norwegen/" data-reveal>
+  <div class="card__img"><img src="/bergfuehrer-demo/img/t/skitouren-finnmark-seiland-norwegen-0s.webp" alt="" loading="lazy" width="760" height="570"><span class="card__tag">Skitouren</span></div>
+  <div class="card__body"><h3>Skitouren Finnmark Nordnorwegen</h3>
+    <div class="card__meta"><span>8 Tage</span><span>Finnmark</span><span><span class="peaks" role="img" aria-label="Schwierigkeit 3 von 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span></span></div>
+    <div class="card__foot"><div class="card__next">Nächster Termin<b>07.03.2027</b><span class='muted small'>+ 1 weitere Termine</span><br><span class="seat">7 Plätze frei</span></div><div class="price"><small>ab</small>3.199 €</div></div>
+  </div></a><a class="card" href="/bergfuehrer-demo/touren/bergrettungskurs-ready-for-rescue/" data-reveal>
+  <div class="card__img"><img src="/bergfuehrer-demo/img/t/bergrettungskurs-ready-for-rescue-0s.webp" alt="" loading="lazy" width="760" height="570"><span class="card__tag">Klettersteig</span></div>
+  <div class="card__body"><h3>Ready for Rescue – Der ultimative Bergrettungskurs für Kletterer und Alpinisten</h3>
+    <div class="card__meta"><span>2 Tage</span><span>Deutschland</span><span><span class="peaks" role="img" aria-label="Schwierigkeit 2 von 5"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></span></span></div>
+    <div class="card__foot"><div class="card__next">Nächster Termin<b>13.03.2027</b><span class='muted small'>+ 6 weitere Termine</span><br><span class="seat">4 Plätze frei</span></div><div class="price"><small>ab</small>279 €</div></div>
+  </div></a><a class="card" href="/bergfuehrer-demo/touren/mehrseillaengen-kletterkurs/" data-reveal>
+  <div class="card__img"><img src="/bergfuehrer-demo/img/t/mehrseillaengen-kletterkurs-0s.webp" alt="" loading="lazy" width="760" height="570"><span class="card__tag">Klettern</span></div>
+  <div class="card__body"><h3>Mehrseillängen-Kletterkurs</h3>
+    <div class="card__meta"><span>2 Tage</span><span>Deutschland</span><span><span class="peaks" role="img" aria-label="Schwierigkeit 3 von 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span></span></div>
+    <div class="card__foot"><div class="card__next">Nächster Termin<b>13.03.2027</b><span class='muted small'>+ 6 weitere Termine</span><br><span class="seat">6 Plätze frei</span></div><div class="price"><small>ab</small>279 €</div></div>
+  </div></a><a class="card" href="/bergfuehrer-demo/touren/skitouren-senja-norwegen/" data-reveal>
+  <div class="card__img"><img src="/bergfuehrer-demo/img/t/skitouren-senja-norwegen-0s.webp" alt="" loading="lazy" width="760" height="570"><span class="card__tag">Skitouren</span></div>
+  <div class="card__body"><h3>Skitouren auf Senja in Norwegen</h3>
+    <div class="card__meta"><span>8 Tage</span><span>Norwegen</span><span><span class="peaks" role="img" aria-label="Schwierigkeit 3 von 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span></span></div>
+    <div class="card__foot"><div class="card__next">Nächster Termin<b>13.03.2027</b><span class='muted small'>+ 1 weitere Termine</span><br><span class="seat">6 Plätze frei</span></div><div class="price"><small>ab</small>2.799 €</div></div>
+  </div></a><a class="card" href="/bergfuehrer-demo/touren/alpinkletterbasiskurs-arco-grundkurs/" data-reveal>
+  <div class="card__img"><img src="/bergfuehrer-demo/img/t/alpinkletterbasiskurs-arco-grundkurs-0s.webp" alt="" loading="lazy" width="760" height="570"><span class="card__tag">Klettern</span></div>
+  <div class="card__body"><h3>Mehrseillängen-/Alpinkletter-Grundkurs in Arco</h3>
+    <div class="card__meta"><span>4 Tage</span><span>Italien</span><span><span class="peaks" role="img" aria-label="Schwierigkeit 2 von 5"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></span></span></div>
+    <div class="card__foot"><div class="card__next">Nächster Termin<b>18.03.2027</b><span class='muted small'>+ 2 weitere Termine</span><br><span class="seat">5 Plätze frei</span></div><div class="price"><small>ab</small>595 €</div></div>
+  </div></a><a class="card" href="/bergfuehrer-demo/touren/skihochtour-silvretta-piz-buin/" data-reveal>
+  <div class="card__img"><img src="/bergfuehrer-demo/img/t/skihochtour-silvretta-piz-buin-0s.webp" alt="" loading="lazy" width="760" height="570"><span class="card__tag">Skitouren</span></div>
+  <div class="card__body"><h3>Skihochtour Silvretta – geführt für fortgeschrittene Skitourengeher</h3>
+    <div class="card__meta"><span>4 Tage</span><span>Österreich</span><span><span class="peaks" role="img" aria-label="Schwierigkeit 4 von 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span></span></div>
+    <div class="card__foot"><div class="card__next">Nächster Termin<b>18.03.2027</b><span class='muted small'>+ 1 weitere Termine</span><br><span class="seat">6 Plätze frei</span></div><div class="price"><small>ab</small>548 €</div></div>
+  </div></a><a class="card" href="/bergfuehrer-demo/touren/kletterkurs-arco/" data-reveal>
+  <div class="card__img"><img src="/bergfuehrer-demo/img/t/kletterkurs-arco-0s.webp" alt="" loading="lazy" width="760" height="570"><span class="card__tag">Klettern</span></div>
+  <div class="card__body"><h3>Kletterkurs Arco – Dein Einstieg ins Felsklettern am Gardasee</h3>
+    <div class="card__meta"><span>3 Tage</span><span>Italien</span><span><span class="peaks" role="img" aria-label="Schwierigkeit 1 von 5"><i class="on"></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i></span></span></div>
+    <div class="card__foot"><div class="card__next">Nächster Termin<b>19.03.2027</b><span class='muted small'>+ 3 weitere Termine</span><br><span class="seat">6 Plätze frei</span></div><div class="price"><small>ab</small>398 €</div></div>
+  </div></a><a class="card" href="/bergfuehrer-demo/touren/klettern-leonidio-griechenland-kletterreise/" data-reveal>
+  <div class="card__img"><img src="/bergfuehrer-demo/img/t/klettern-leonidio-griechenland-kletterreise-0s.webp" alt="" loading="lazy" width="760" height="570"><span class="card__tag">Klettern</span></div>
+  <div class="card__body"><h3>Kletterreise Leonidio Griechenland</h3>
+    <div class="card__meta"><span>8 Tage</span><span>Griechenland</span><span><span class="peaks" role="img" aria-label="Schwierigkeit 2 von 5"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></span></span></div>
+    <div class="card__foot"><div class="card__next">Nächster Termin<b>20.03.2027</b><span class='muted small'>+ 3 weitere Termine</span><br><span class="seat">6 Plätze frei</span></div><div class="price"><small>ab</small>800 €</div></div>
+  </div></a><a class="card" href="/bergfuehrer-demo/touren/skitouren-valle-maira-piemont/" data-reveal>
+  <div class="card__img"><img src="/bergfuehrer-demo/img/t/skitouren-valle-maira-piemont-0s.webp" alt="" loading="lazy" width="760" height="570"><span class="card__tag">Skitourenreisen</span></div>
+  <div class="card__body"><h3>Skitouren im Valle Maira, Piemont</h3>
+    <div class="card__meta"><span>8 Tage</span><span>Italien</span><span><span class="peaks" role="img" aria-label="Schwierigkeit 2 von 5"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></span></span></div>
+    <div class="card__foot"><div class="card__next">Nächster Termin<b>20.03.2027</b><span class="seat">6 Plätze frei</span></div><div class="price"><small>ab</small>1.689 €</div></div>
+  </div></a><a class="card" href="/bergfuehrer-demo/touren/skitour-ortler-cevedale/" data-reveal>
+  <div class="card__img"><img src="/bergfuehrer-demo/img/t/skitour-ortler-cevedale-0s.webp" alt="" loading="lazy" width="760" height="570"><span class="card__tag">Skitouren</span></div>
+  <div class="card__body"><h3>Skitour Ortler-Cevedale</h3>
+    <div class="card__meta"><span>4 Tage</span><span>Italien</span><span><span class="peaks" role="img" aria-label="Schwierigkeit 4 von 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span></span></div>
+    <div class="card__foot"><div class="card__next">Nächster Termin<b>25.03.2027</b><span class='muted small'>+ 1 weitere Termine</span><br><span class="seat">6 Plätze frei</span></div><div class="price"><small>ab</small>548 €</div></div>
+  </div></a><a class="card" href="/bergfuehrer-demo/touren/kletterkurs-einsteiger/" data-reveal>
+  <div class="card__img"><img src="/bergfuehrer-demo/img/t/kletterkurs-einsteiger-0s.webp" alt="" loading="lazy" width="760" height="570"><span class="card__tag">Klettern</span></div>
+  <div class="card__body"><h3>Kletterkurs am Fels für Einsteiger in Ohlstadt – 1 Tag</h3>
+    <div class="card__meta"><span>1 Tag</span><span>Deutschland</span><span><span class="peaks" role="img" aria-label="Schwierigkeit 1 von 5"><i class="on"></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i></span></span></div>
+    <div class="card__foot"><div class="card__next">Nächster Termin<b>27.03.2027</b><span class='muted small'>+ 6 weitere Termine</span><br><span class="seat">8 Plätze frei</span></div><div class="price"><small>ab</small>109 €</div></div>
+  </div></a><a class="card" href="/bergfuehrer-demo/touren/sportkletterkurs-klettern-ohlstadt/" data-reveal>
+  <div class="card__img"><img src="/bergfuehrer-demo/img/t/sportkletterkurs-klettern-ohlstadt-0s.webp" alt="" loading="lazy" width="760" height="570"><span class="card__tag">Klettern</span></div>
+  <div class="card__body"><h3>Sportkletterkurs – Grundkurs Felsklettern im Klettergarten Ohlstadt – 2 Tage</h3>
+    <div class="card__meta"><span>2 Tage</span><span>Deutschland</span><span><span class="peaks" role="img" aria-label="Schwierigkeit 2 von 5"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></span></span></div>
+    <div class="card__foot"><div class="card__next">Nächster Termin<b>27.03.2027</b><span class='muted small'>+ 6 weitere Termine</span><br><span class="seat">6 Plätze frei</span></div><div class="price"><small>ab</small>249 €</div></div>
+  </div></a><a class="card" href="/bergfuehrer-demo/touren/kletterkurs-vorstieg-anfaenger/" data-reveal>
+  <div class="card__img"><img src="/bergfuehrer-demo/img/t/kletterkurs-vorstieg-anfaenger-0s.webp" alt="" loading="lazy" width="760" height="570"><span class="card__tag">Klettern</span></div>
+  <div class="card__body"><h3>Fels-Kletterkurs für Einsteiger – Teil II</h3>
+    <div class="card__meta"><span>1 Tag</span><span>Deutschland</span><span><span class="peaks" role="img" aria-label="Schwierigkeit 1 von 5"><i class="on"></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i></span></span></div>
+    <div class="card__foot"><div class="card__next">Nächster Termin<b>28.03.2027</b><span class='muted small'>+ 6 weitere Termine</span><br><span class="seat">6 Plätze frei</span></div><div class="price"><small>ab</small>149 €</div></div>
+  </div></a><a class="card" href="/bergfuehrer-demo/touren/tradkletterkurs-mobile-sicherungen-legen/" data-reveal>
+  <div class="card__img"><img src="/bergfuehrer-demo/img/t/tradkletterkurs-mobile-sicherungen-legen-0s.webp" alt="" loading="lazy" width="760" height="570"><span class="card__tag">Klettern</span></div>
+  <div class="card__body"><h3>Aufbaukletterkurs: Tradklettern – mobile Sicherungen legen</h3>
+    <div class="card__meta"><span>1 Tag</span><span>Deutschland</span><span><span class="peaks" role="img" aria-label="Schwierigkeit 2 von 5"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></span></span></div>
+    <div class="card__foot"><div class="card__next">Nächster Termin<b>28.03.2027</b><span class='muted small'>+ 6 weitere Termine</span><br><span class="seat">6 Plätze frei</span></div><div class="price"><small>ab</small>129 €</div></div>
+  </div></a><a class="card" href="/bergfuehrer-demo/touren/skitour-skihochtourenkurs-grossvenediger/" data-reveal>
+  <div class="card__img"><img src="/bergfuehrer-demo/img/t/skitour-skihochtourenkurs-grossvenediger-0s.webp" alt="" loading="lazy" width="760" height="570"><span class="card__tag">Skitouren</span></div>
+  <div class="card__body"><h3>Geführte Skitour auf den Großvenediger – Hohe Tauern</h3>
+    <div class="card__meta"><span>2 Tage</span><span>Österreich</span><span><span class="peaks" role="img" aria-label="Schwierigkeit 4 von 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span></span></div>
+    <div class="card__foot"><div class="card__next">Nächster Termin<b>03.04.2027</b><span class='muted small'>+ 2 weitere Termine</span><br><span class="seat">8 Plätze frei</span></div><div class="price"><small>ab</small>268 €</div></div>
+  </div></a><a class="card" href="/bergfuehrer-demo/touren/wanderreise-lykischer-weg-tuerkei-trekking/" data-reveal>
+  <div class="card__img"><img src="/bergfuehrer-demo/img/t/wanderreise-lykischer-weg-tuerkei-trekking-0s.webp" alt="" loading="lazy" width="760" height="570"><span class="card__tag">Trekking</span></div>
+  <div class="card__body"><h3>Lykischer Weg Türkei</h3>
+    <div class="card__meta"><span>8 Tage</span><span>Türkei</span><span><span class="peaks" role="img" aria-label="Schwierigkeit 1 von 5"><i class="on"></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i></span></span></div>
+    <div class="card__foot"><div class="card__next">Nächster Termin<b>03.04.2027</b><span class='muted small'>+ 1 weitere Termine</span><br><span class="seat">10 Plätze frei</span></div><div class="price"><small>ab</small>1.690 €</div></div>
+  </div></a><a class="card" href="/bergfuehrer-demo/touren/alpinklettern-kletterkurs-garmisch/" data-reveal>
+  <div class="card__img"><img src="/bergfuehrer-demo/img/t/alpinklettern-kletterkurs-garmisch-0s.webp" alt="" loading="lazy" width="760" height="570"><span class="card__tag">Klettern</span></div>
+  <div class="card__body"><h3>Alpinklettern Basiskurs Garmisch</h3>
+    <div class="card__meta"><span>4 Tage</span><span>Deutschland</span><span><span class="peaks" role="img" aria-label="Schwierigkeit 2 von 5"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></span></span></div>
+    <div class="card__foot"><div class="card__next">Nächster Termin<b>15.04.2027</b><span class='muted small'>+ 4 weitere Termine</span><br><span class="seat">6 Plätze frei</span></div><div class="price"><small>ab</small>649 €</div></div>
+  </div></a><a class="card" href="/bergfuehrer-demo/touren/sardinien-wanderwoche-ostkueste/" data-reveal>
+  <div class="card__img"><img src="/bergfuehrer-demo/img/t/sardinien-wanderwoche-ostkueste-0s.webp" alt="" loading="lazy" width="760" height="570"><span class="card__tag">Trekking</span></div>
+  <div class="card__body"><h3>Wanderurlaub im wilden Osten Sardiniens</h3>
+    <div class="card__meta"><span>8 Tage</span><span>Italien</span><span><span class="peaks" role="img" aria-label="Schwierigkeit 2 von 5"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></span></span></div>
+    <div class="card__foot"><div class="card__next">Nächster Termin<b>17.04.2027</b><span class='muted small'>+ 1 weitere Termine</span><br><span class="seat">8 Plätze frei</span></div><div class="price"><small>ab</small>1.499 €</div></div>
+  </div></a><a class="card" href="/bergfuehrer-demo/touren/bhutan-jomolhari-trekking-reise/" data-reveal>
+  <div class="card__img"><img src="/bergfuehrer-demo/img/t/bhutan-jomolhari-trekking-reise-0s.webp" alt="" loading="lazy" width="760" height="570"><span class="card__tag">Trekking</span></div>
+  <div class="card__body"><h3>Bhutan Kultur- &amp; Wanderreise auf dem Jomolhari Trek</h3>
+    <div class="card__meta"><span>13 Tage</span><span>Bhutan</span><span><span class="peaks" role="img" aria-label="Schwierigkeit 2 von 5"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></span></span></div>
+    <div class="card__foot"><div class="card__next">Nächster Termin<b>19.04.2027</b><span class='muted small'>+ 1 weitere Termine</span><br><span class="seat">6 Plätze frei</span></div><div class="price"><small>ab</small>4.998 €</div></div>
+  </div></a><a class="card" href="/bergfuehrer-demo/touren/bhutan-trekking-reise-druk-path/" data-reveal>
+  <div class="card__img"><img src="/bergfuehrer-demo/img/t/bhutan-trekking-reise-druk-path-0s.webp" alt="" loading="lazy" width="760" height="570"><span class="card__tag">Trekking</span></div>
+  <div class="card__body"><h3>Bhutan Kultur- &amp; Trekkingreise auf dem DRUK PATH</h3>
+    <div class="card__meta"><span>13 Tage</span><span>Bhutan</span><span><span class="peaks" role="img" aria-label="Schwierigkeit 2 von 5"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></span></span></div>
+    <div class="card__foot"><div class="card__next">Nächster Termin<b>19.04.2027</b><span class='muted small'>+ 1 weitere Termine</span><br><span class="seat">6 Plätze frei</span></div><div class="price"><small>ab</small>4.998 €</div></div>
+  </div></a><a class="card" href="/bergfuehrer-demo/touren/vorbereitungskurs-alpenueberquerung-im-harz/" data-reveal>
+  <div class="card__img"><img src="/bergfuehrer-demo/img/t/vorbereitungskurs-alpenueberquerung-im-harz-0s.webp" alt="" loading="lazy" width="760" height="570"><span class="card__tag">Alpenüberquerung</span></div>
+  <div class="card__body"><h3>Vorbereitungskurs Alpenüberquerung im Harz</h3>
+    <div class="card__meta"><span>3 Tage</span><span>Deutschland</span><span><span class="peaks" role="img" aria-label="Schwierigkeit 2 von 5"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></span></span></div>
+    <div class="card__foot"><div class="card__next">Nächster Termin<b>07.05.2027</b><span class="seat">12 Plätze frei</span></div><div class="price"><small>ab</small>639 €</div></div>
+  </div></a><a class="card" href="/bergfuehrer-demo/touren/mallorca-tramuntana-wandern/" data-reveal>
+  <div class="card__img"><img src="/bergfuehrer-demo/img/t/mallorca-tramuntana-wandern-0s.webp" alt="" loading="lazy" width="760" height="570"><span class="card__tag">Trekking</span></div>
+  <div class="card__body"><h3>Wanderwoche Mallorca</h3>
+    <div class="card__meta"><span>7 Tage</span><span>Spanien</span><span><span class="peaks" role="img" aria-label="Schwierigkeit 2 von 5"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></span></span></div>
+    <div class="card__foot"><div class="card__next">Nächster Termin<b>08.05.2027</b><span class="seat">9 Plätze frei</span></div><div class="price"><small>ab</small>1.399 €</div></div>
+  </div></a><a class="card" href="/bergfuehrer-demo/touren/alpenueberquerung-vorbereitungskurs/" data-reveal>
+  <div class="card__img"><img src="/bergfuehrer-demo/img/t/alpenueberquerung-vorbereitungskurs-0s.webp" alt="" loading="lazy" width="760" height="570"><span class="card__tag">Alpenüberquerung</span></div>
+  <div class="card__body"><h3>Alpen­über­querung Vorbereitungs­kurs</h3>
+    <div class="card__meta"><span>3 Tage</span><span>Österreich</span><span><span class="peaks" role="img" aria-label="Schwierigkeit 2 von 5"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></span></span></div>
+    <div class="card__foot"><div class="card__next">Nächster Termin<b>14.05.2027</b><span class="seat">11 Plätze frei</span></div><div class="price"><small>ab</small>430 €</div></div>
+  </div></a><a class="card" href="/bergfuehrer-demo/touren/gletscherkurs-hochtourenkurs/" data-reveal>
+  <div class="card__img"><img src="/bergfuehrer-demo/img/t/gletscherkurs-hochtourenkurs-0s.webp" alt="" loading="lazy" width="760" height="570"><span class="card__tag">Hochtouren</span></div>
+  <div class="card__body"><h3>Hochtourenkurs &amp; Gletscherkurs am Großvenediger</h3>
+    <div class="card__meta"><span>4 Tage</span><span>Österreich</span><span><span class="peaks" role="img" aria-label="Schwierigkeit 3 von 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span></span></div>
+    <div class="card__foot"><div class="card__next">Nächster Termin<b>20.05.2027</b><span class='muted small'>+ 4 weitere Termine</span><br><span class="seat">5 Plätze frei</span></div><div class="price"><small>ab</small>499 €</div></div>
+  </div></a><a class="card" href="/bergfuehrer-demo/touren/alpinklettern-aufbaukurs-garmisch/" data-reveal>
+  <div class="card__img"><img src="/bergfuehrer-demo/img/t/alpinklettern-aufbaukurs-garmisch-0s.webp" alt="" loading="lazy" width="760" height="570"><span class="card__tag">Klettern</span></div>
+  <div class="card__body"><h3>Alpinklettern Aufbaukurs Garmisch</h3>
+    <div class="card__meta"><span>4 Tage</span><span>Deutschland</span><span><span class="peaks" role="img" aria-label="Schwierigkeit 3 von 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span></span></div>
+    <div class="card__foot"><div class="card__next">Nächster Termin<b>03.06.2027</b><span class='muted small'>+ 1 weitere Termine</span><br><span class="seat">5 Plätze frei</span></div><div class="price"><small>ab</small>649 €</div></div>
+  </div></a><a class="card" href="/bergfuehrer-demo/touren/klettersteig-zugspitze-hoellental/" data-reveal>
+  <div class="card__img"><img src="/bergfuehrer-demo/img/t/klettersteig-zugspitze-hoellental-0s.webp" alt="" loading="lazy" width="760" height="570"><span class="card__tag">Zugspitze</span></div>
+  <div class="card__body"><h3>Klettersteig Zugspitze durchs Höllental</h3>
+    <div class="card__meta"><span>1 Tag</span><span>Deutschland</span><span><span class="peaks" role="img" aria-label="Schwierigkeit 4 von 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span></span></div>
+    <div class="card__foot"><div class="card__next">Nächster Termin<b>05.06.2027</b><span class='muted small'>+ 6 weitere Termine</span><br><span class="seat seat--few">Nur noch 3 Plätze</span></div><div class="price"><small>ab</small>189 €</div></div>
+  </div></a><a class="card" href="/bergfuehrer-demo/touren/wandern-zugspitze-reintal/" data-reveal>
+  <div class="card__img"><img src="/bergfuehrer-demo/img/t/wandern-zugspitze-reintal-0s.webp" alt="" loading="lazy" width="760" height="570"><span class="card__tag">Zugspitze</span></div>
+  <div class="card__body"><h3>Wanderung auf die Zugspitze übers Reintal</h3>
+    <div class="card__meta"><span>2 Tage</span><span>Deutschland</span><span><span class="peaks" role="img" aria-label="Schwierigkeit 3 von 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span></span></div>
+    <div class="card__foot"><div class="card__next">Nächster Termin<b>05.06.2027</b><span class='muted small'>+ 6 weitere Termine</span><br><span class="seat">8 Plätze frei</span></div><div class="price"><small>ab</small>219 €</div></div>
+  </div></a><a class="card" href="/bergfuehrer-demo/touren/alpenueberquerung-tegernsee-sterzing/" data-reveal>
+  <div class="card__img"><img src="/bergfuehrer-demo/img/t/alpenueberquerung-tegernsee-sterzing-0s.webp" alt="" loading="lazy" width="760" height="570"><span class="card__tag">Alpenüberquerung</span></div>
+  <div class="card__body"><h3>Alpenüberquerung Tegernsee – Sterzing</h3>
+    <div class="card__meta"><span>7 Tage</span><span>Deutschland</span><span><span class="peaks" role="img" aria-label="Schwierigkeit 2 von 5"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></span></span></div>
+    <div class="card__foot"><div class="card__next">Nächster Termin<b>06.06.2027</b><span class='muted small'>+ 4 weitere Termine</span><br><span class="seat">5 Plätze frei</span></div><div class="price"><small>ab</small>1.589 €</div></div>
+  </div></a><a class="card" href="/bergfuehrer-demo/touren/klettersteig-alpspitze/" data-reveal>
+  <div class="card__img"><img src="/bergfuehrer-demo/img/t/klettersteig-alpspitze-0s.webp" alt="" loading="lazy" width="760" height="570"><span class="card__tag">Klettersteig</span></div>
+  <div class="card__body"><h3>Klettersteigführung Alpspitze – Erlebnis Alpspitz-Ferrata</h3>
+    <div class="card__meta"><span>1 Tag</span><span>Deutschland</span><span><span class="peaks" role="img" aria-label="Schwierigkeit 2 von 5"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></span></span></div>
+    <div class="card__foot"><div class="card__next">Nächster Termin<b>06.06.2027</b><span class='muted small'>+ 6 weitere Termine</span><br><span class="seat">6 Plätze frei</span></div><div class="price"><small>ab</small>129 €</div></div>
+  </div></a><a class="card" href="/bergfuehrer-demo/touren/zugspitze-wandern-wiener-neustaedter-huette/" data-reveal>
+  <div class="card__img"><img src="/bergfuehrer-demo/img/t/zugspitze-wandern-wiener-neustaedter-huette-0s.webp" alt="" loading="lazy" width="760" height="570"><span class="card__tag">Zugspitze</span></div>
+  <div class="card__body"><h3>Führung auf die Zugspitze via Stopselzieher-Klettersteig &amp; Wiener Neustädter Hütte</h3>
+    <div class="card__meta"><span>1 Tag</span><span>Österreich</span><span><span class="peaks" role="img" aria-label="Schwierigkeit 3 von 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span></span></div>
+    <div class="card__foot"><div class="card__next">Nächster Termin<b>11.06.2027</b><span class='muted small'>+ 6 weitere Termine</span><br><span class="seat">6 Plätze frei</span></div><div class="price"><small>ab</small>149 €</div></div>
+  </div></a><a class="card" href="/bergfuehrer-demo/touren/klettersteigkurs-bergsteigerkurs/" data-reveal>
+  <div class="card__img"><img src="/bergfuehrer-demo/img/t/klettersteigkurs-bergsteigerkurs-0s.webp" alt="" loading="lazy" width="760" height="570"><span class="card__tag">Klettersteig</span></div>
+  <div class="card__body"><h3>Klettersteigkurs in Ohlstadt und Garmisch</h3>
+    <div class="card__meta"><span>2 Tage</span><span>Deutschland</span><span><span class="peaks" role="img" aria-label="Schwierigkeit 2 von 5"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></span></span></div>
+    <div class="card__foot"><div class="card__next">Nächster Termin<b>12.06.2027</b><span class='muted small'>+ 3 weitere Termine</span><br><span class="seat">8 Plätze frei</span></div><div class="price"><small>ab</small>250 €</div></div>
+  </div></a><a class="card" href="/bergfuehrer-demo/touren/zugspitze-wandern-gatterl-ehrwald/" data-reveal>
+  <div class="card__img"><img src="/bergfuehrer-demo/img/t/zugspitze-wandern-gatterl-ehrwald-0s.webp" alt="" loading="lazy" width="760" height="570"><span class="card__tag">Zugspitze</span></div>
+  <div class="card__body"><h3>Wanderung Zugspitze via Gatterl – 1 Tag</h3>
+    <div class="card__meta"><span>1 Tag</span><span>Österreich</span><span><span class="peaks" role="img" aria-label="Schwierigkeit 2 von 5"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></span></span></div>
+    <div class="card__foot"><div class="card__next">Nächster Termin<b>12.06.2027</b><span class='muted small'>+ 6 weitere Termine</span><br><span class="seat">8 Plätze frei</span></div><div class="price"><small>ab</small>119 €</div></div>
+  </div></a><a class="card" href="/bergfuehrer-demo/touren/alpenueberquerung-zugspitze-meran/" data-reveal>
+  <div class="card__img"><img src="/bergfuehrer-demo/img/t/alpenueberquerung-zugspitze-meran-0s.webp" alt="" loading="lazy" width="760" height="570"><span class="card__tag">Alpenüberquerung</span></div>
+  <div class="card__body"><h3>Alpenüberquerung von der Zugspitze nach Meran</h3>
+    <div class="card__meta"><span>7 Tage</span><span>Deutschland</span><span><span class="peaks" role="img" aria-label="Schwierigkeit 3 von 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span></span></div>
+    <div class="card__foot"><div class="card__next">Nächster Termin<b>19.06.2027</b><span class='muted small'>+ 1 weitere Termine</span><br><span class="seat">11 Plätze frei</span></div><div class="price"><small>ab</small>1.629 €</div></div>
+  </div></a><a class="card" href="/bergfuehrer-demo/touren/alpenueberquerung-kitzbuhel-drei-zinnen/" data-reveal>
+  <div class="card__img"><img src="/bergfuehrer-demo/img/t/alpenueberquerung-kitzbuhel-drei-zinnen-0s.webp" alt="" loading="lazy" width="760" height="570"><span class="card__tag">Alpenüberquerung</span></div>
+  <div class="card__body"><h3>Alpenüberquerung Kitzbühel – Drei Zinnen mit Hotelkomfort</h3>
+    <div class="card__meta"><span>6 Tage</span><span>Italien</span><span><span class="peaks" role="img" aria-label="Schwierigkeit 2 von 5"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></span></span></div>
+    <div class="card__foot"><div class="card__next">Nächster Termin<b>20.06.2027</b><span class='muted small'>+ 2 weitere Termine</span><br><span class="seat">10 Plätze frei</span></div><div class="price"><small>ab</small>1.449 €</div></div>
+  </div></a><a class="card" href="/bergfuehrer-demo/touren/alpinklettern-alpinklettertage-garmisch/" data-reveal>
+  <div class="card__img"><img src="/bergfuehrer-demo/img/t/alpinklettern-alpinklettertage-garmisch-0s.webp" alt="" loading="lazy" width="760" height="570"><span class="card__tag">Klettern</span></div>
+  <div class="card__body"><h3>Alpinklettertage in Garmisch – mit Bergführer</h3>
+    <div class="card__meta"><span>4 Tage</span><span>Deutschland</span><span><span class="peaks" role="img" aria-label="Schwierigkeit 3 von 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span></span></div>
+    <div class="card__foot"><div class="card__next">Nächster Termin<b>24.06.2027</b><span class='muted small'>+ 1 weitere Termine</span><br><span class="seat">4 Plätze frei</span></div><div class="price"><small>ab</small>849 €</div></div>
+  </div></a><a class="card" href="/bergfuehrer-demo/touren/bergzeit-alpenueberquerung-spitzingsee-sterzing/" data-reveal>
+  <div class="card__img"><img src="/bergfuehrer-demo/img/t/bergzeit-alpenueberquerung-spitzingsee-sterzing-0s.webp" alt="" loading="lazy" width="760" height="570"><span class="card__tag">Alpenüberquerung</span></div>
+  <div class="card__body"><h3>Bergzeit Alpenüberquerung vom Spitzingsee nach Sterzing</h3>
+    <div class="card__meta"><span>6 Tage</span><span>Deutschland</span><span><span class="peaks" role="img" aria-label="Schwierigkeit 2 von 5"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></span></span></div>
+    <div class="card__foot"><div class="card__next">Nächster Termin<b>26.06.2027</b><span class='muted small'>+ 1 weitere Termine</span><br><span class="seat">12 Plätze frei</span></div><div class="price"><small>ab</small>1.479 €</div></div>
+  </div></a><a class="card" href="/bergfuehrer-demo/touren/oetztal-genuss-wandern/" data-reveal>
+  <div class="card__img"><img src="/bergfuehrer-demo/img/t/oetztal-genuss-wandern-0s.webp" alt="" loading="lazy" width="760" height="570"><span class="card__tag">Wandern</span></div>
+  <div class="card__body"><h3>Ötzis – Genuss – Woche im Ötztal</h3>
+    <div class="card__meta"><span>6 Tage</span><span>Österreich</span><span><span class="peaks" role="img" aria-label="Schwierigkeit 3 von 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span></span></div>
+    <div class="card__foot"><div class="card__next">Nächster Termin<b>27.06.2027</b><span class='muted small'>+ 1 weitere Termine</span><br><span class="seat">10 Plätze frei</span></div><div class="price"><small>ab</small>1.389 €</div></div>
+  </div></a><a class="card" href="/bergfuehrer-demo/touren/alpenueberquerung-watzmann-drei-zinnen/" data-reveal>
+  <div class="card__img"><img src="/bergfuehrer-demo/img/t/alpenueberquerung-watzmann-drei-zinnen-0s.webp" alt="" loading="lazy" width="760" height="570"><span class="card__tag">Alpenüberquerung</span></div>
+  <div class="card__body"><h3>Alpenüberquerung – Vom Watzmann zu den Drei Zinnen</h3>
+    <div class="card__meta"><span>7 Tage</span><span>Berchtesgadener Land</span><span><span class="peaks" role="img" aria-label="Schwierigkeit 3 von 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span></span></div>
+    <div class="card__foot"><div class="card__next">Nächster Termin<b>03.07.2027</b><span class='muted small'>+ 2 weitere Termine</span><br><span class="seat">5 Plätze frei</span></div><div class="price"><small>ab</small>1.249 €</div></div>
+  </div></a><a class="card" href="/bergfuehrer-demo/touren/klettersteige-dolomiten/" data-reveal>
+  <div class="card__img"><img src="/bergfuehrer-demo/img/t/klettersteige-dolomiten-0s.webp" alt="" loading="lazy" width="760" height="570"><span class="card__tag">Klettersteig</span></div>
+  <div class="card__body"><h3>Klettersteigwoche in den Dolomiten – Abenteuer in der Brenta-Gruppe</h3>
+    <div class="card__meta"><span>6 Tage</span><span>Brenta</span><span><span class="peaks" role="img" aria-label="Schwierigkeit 3 von 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span></span></div>
+    <div class="card__foot"><div class="card__next">Nächster Termin<b>04.07.2027</b><span class='muted small'>+ 3 weitere Termine</span><br><span class="seat">6 Plätze frei</span></div><div class="price"><small>ab</small>1.185 €</div></div>
+  </div></a><a class="card" href="/bergfuehrer-demo/touren/alpenueberquerung-garmisch-meran/" data-reveal>
+  <div class="card__img"><img src="/bergfuehrer-demo/img/t/alpenueberquerung-garmisch-meran-0s.webp" alt="" loading="lazy" width="760" height="570"><span class="card__tag">Alpenüberquerung</span></div>
+  <div class="card__body"><h3>Alpenüberquerung Garmisch – Meran</h3>
+    <div class="card__meta"><span>7 Tage</span><span>Deutschland</span><span><span class="peaks" role="img" aria-label="Schwierigkeit 3 von 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span></span></div>
+    <div class="card__foot"><div class="card__next">Nächster Termin<b>10.07.2027</b><span class='muted small'>+ 4 weitere Termine</span><br><span class="seat">10 Plätze frei</span></div><div class="price"><small>ab</small>1.249 €</div></div>
+  </div></a><a class="card" href="/bergfuehrer-demo/touren/gletschertour-hochtour-wildspitze/" data-reveal>
+  <div class="card__img"><img src="/bergfuehrer-demo/img/t/gletschertour-hochtour-wildspitze-0s.webp" alt="" loading="lazy" width="760" height="570"><span class="card__tag">Hochtouren</span></div>
+  <div class="card__body"><h3>Hochtour mit Besteigung Wildspitze</h3>
+    <div class="card__meta"><span>2 Tage</span><span>Österreich</span><span><span class="peaks" role="img" aria-label="Schwierigkeit 4 von 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span></span></div>
+    <div class="card__foot"><div class="card__next">Nächster Termin<b>10.07.2027</b><span class='muted small'>+ 3 weitere Termine</span><br><span class="seat">6 Plätze frei</span></div><div class="price"><small>ab</small>329 €</div></div>
+  </div></a><a class="card" href="/bergfuehrer-demo/touren/gletschertour-hochtour-zuckerhuetl/" data-reveal>
+  <div class="card__img"><img src="/bergfuehrer-demo/img/t/gletschertour-hochtour-zuckerhuetl-0s.webp" alt="" loading="lazy" width="760" height="570"><span class="card__tag">Hochtouren</span></div>
+  <div class="card__body"><h3>Aufbau Hochtourenkurs mit Zuckerhütl Besteigung</h3>
+    <div class="card__meta"><span>2 Tage</span><span>Österreich</span><span><span class="peaks" role="img" aria-label="Schwierigkeit 3 von 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span></span></div>
+    <div class="card__foot"><div class="card__next">Nächster Termin<b>10.07.2027</b><span class='muted small'>+ 3 weitere Termine</span><br><span class="seat">6 Plätze frei</span></div><div class="price"><small>ab</small>349 €</div></div>
+  </div></a><a class="card" href="/bergfuehrer-demo/touren/alpenueberquerung-garmisch-sterzing/" data-reveal>
+  <div class="card__img"><img src="/bergfuehrer-demo/img/t/alpenueberquerung-garmisch-sterzing-0s.webp" alt="" loading="lazy" width="760" height="570"><span class="card__tag">Alpenüberquerung</span></div>
+  <div class="card__body"><h3>Alpenüberquerung Garmisch – Sterzing</h3>
+    <div class="card__meta"><span>7 Tage</span><span>Deutschland</span><span><span class="peaks" role="img" aria-label="Schwierigkeit 2 von 5"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></span></span></div>
+    <div class="card__foot"><div class="card__next">Nächster Termin<b>11.07.2027</b><span class='muted small'>+ 1 weitere Termine</span><br><span class="seat">10 Plätze frei</span></div><div class="price"><small>ab</small>1.549 €</div></div>
+  </div></a><a class="card" href="/bergfuehrer-demo/touren/sportkletterkurs-grundkurs-klettern/" data-reveal>
+  <div class="card__img"><img src="/bergfuehrer-demo/img/t/sportkletterkurs-grundkurs-klettern-0s.webp" alt="" loading="lazy" width="760" height="570"><span class="card__tag">Klettern</span></div>
+  <div class="card__body"><h3>Sportkletterkurs – Grundkurs 2 Tage auf dem Brauneck</h3>
+    <div class="card__meta"><span>2 Tage</span><span>Deutschland</span><span><span class="peaks" role="img" aria-label="Schwierigkeit 2 von 5"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></span></span></div>
+    <div class="card__foot"><div class="card__next">Nächster Termin<b>24.07.2027</b><span class='muted small'>+ 2 weitere Termine</span><br><span class="seat">6 Plätze frei</span></div><div class="price"><small>ab</small>249 €</div></div>
+  </div></a><a class="card" href="/bergfuehrer-demo/touren/sellrainer-huettenrunde/" data-reveal>
+  <div class="card__img"><img src="/bergfuehrer-demo/img/t/sellrainer-huettenrunde-0s.webp" alt="" loading="lazy" width="760" height="570"><span class="card__tag">Wandern</span></div>
+  <div class="card__body"><h3>Sellrainer Höhenweg – die Sellrainer Hüttenrunde in den Stubaier Alpen</h3>
+    <div class="card__meta"><span>6 Tage</span><span>Österreich</span><span><span class="peaks" role="img" aria-label="Schwierigkeit 3 von 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span></span></div>
+    <div class="card__foot"><div class="card__next">Nächster Termin<b>27.07.2027</b><span class="seat">7 Plätze frei</span></div><div class="price"><small>ab</small>1.249 €</div></div>
+  </div></a><a class="card" href="/bergfuehrer-demo/touren/wandern-dolomiten-standort-gefuehrt/" data-reveal>
+  <div class="card__img"><img src="/bergfuehrer-demo/img/t/wandern-dolomiten-standort-gefuehrt-0s.webp" alt="" loading="lazy" width="760" height="570"><span class="card__tag">Wandern</span></div>
+  <div class="card__body"><h3>Dolomiten Standortwoche</h3>
+    <div class="card__meta"><span>6 Tage</span><span>Dolomiten</span><span><span class="peaks" role="img" aria-label="Schwierigkeit 2 von 5"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></span></span></div>
+    <div class="card__foot"><div class="card__next">Nächster Termin<b>01.08.2027</b><span class="seat">10 Plätze frei</span></div><div class="price"><small>ab</small>1.699 €</div></div>
+  </div></a><a class="card" href="/bergfuehrer-demo/touren/wandern-dolomitendurchquerung-komfort/" data-reveal>
+  <div class="card__img"><img src="/bergfuehrer-demo/img/t/wandern-dolomitendurchquerung-komfort-0s.webp" alt="" loading="lazy" width="760" height="570"><span class="card__tag">Alpenüberquerung</span></div>
+  <div class="card__body"><h3>Wandern durch die Dolomiten mit Hotelkomfort</h3>
+    <div class="card__meta"><span>6 Tage</span><span>Dolomiten</span><span><span class="peaks" role="img" aria-label="Schwierigkeit 2 von 5"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></span></span></div>
+    <div class="card__foot"><div class="card__next">Nächster Termin<b>01.08.2027</b><span class='muted small'>+ 1 weitere Termine</span><br><span class="seat">10 Plätze frei</span></div><div class="price"><small>ab</small>1.749 €</div></div>
+  </div></a><a class="card" href="/bergfuehrer-demo/touren/norwegen-wanderreise-seiland/" data-reveal>
+  <div class="card__img"><img src="/bergfuehrer-demo/img/t/norwegen-wanderreise-seiland-0s.webp" alt="" loading="lazy" width="760" height="570"><span class="card__tag">Trekking</span></div>
+  <div class="card__body"><h3>Wanderreise Norwegen: Wanderwoche auf Seiland zwischen Alta &amp; Hammerfest</h3>
+    <div class="card__meta"><span>9 Tage</span><span>Finnmark</span><span><span class="peaks" role="img" aria-label="Schwierigkeit 3 von 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span></span></div>
+    <div class="card__foot"><div class="card__next">Nächster Termin<b>27.08.2027</b><span class="seat">7 Plätze frei</span></div><div class="price"><small>ab</small>3.199 €</div></div>
+  </div></a><a class="card" href="/bergfuehrer-demo/touren/selvaggio-blu-sardinien-kletter-trekking/" data-reveal>
+  <div class="card__img"><img src="/bergfuehrer-demo/img/t/selvaggio-blu-sardinien-kletter-trekking-0s.webp" alt="" loading="lazy" width="760" height="570"><span class="card__tag">Trekking</span></div>
+  <div class="card__body"><h3>Kletter-Trekking Selvaggio Blu</h3>
+    <div class="card__meta"><span>7 Tage</span><span>Italien</span><span><span class="peaks" role="img" aria-label="Schwierigkeit 4 von 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span></span></div>
+    <div class="card__foot"><div class="card__next">Nächster Termin<b>26.09.2027</b><span class="seat">10 Plätze frei</span></div><div class="price"><small>ab</small>1.489 €</div></div>
+  </div></a><a class="card" href="/bergfuehrer-demo/touren/allalinhorn-strahlhorn-hochtour/" data-reveal>
+  <div class="card__img"><img src="/bergfuehrer-demo/img/t/allalinhorn-strahlhorn-hochtour-0s.webp" alt="" loading="lazy" width="760" height="570"><span class="card__tag">Hochtouren</span></div>
+  <div class="card__body"><h3>Geführte Hochtouren Allalinhorn &amp; Strahlhorn</h3>
+    <div class="card__meta"><span>2 Tage</span><span>Schweiz</span><span><span class="peaks" role="img" aria-label="Schwierigkeit 2 von 5"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></span></span></div>
+    <div class="card__foot"><div class="card__next">Termine<b>In Planung</b><span class="seat seat--none">Wunschtermin anfragen</span></div><div class="price"><small>ab</small>765 €</div></div>
+  </div></a><a class="card" href="/bergfuehrer-demo/touren/alpenueberquerung-meran-gardasee/" data-reveal>
+  <div class="card__img"><img src="/bergfuehrer-demo/img/t/alpenueberquerung-meran-gardasee-0s.webp" alt="" loading="lazy" width="760" height="570"><span class="card__tag">Alpenüberquerung</span></div>
+  <div class="card__body"><h3>Alpenüberquerung von Meran zum Gardasee</h3>
+    <div class="card__meta"><span>6 Tage</span><span>Brenta</span><span><span class="peaks" role="img" aria-label="Schwierigkeit 3 von 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span></span></div>
+    <div class="card__foot"><div class="card__next">Termine<b>In Planung</b><span class="seat seat--none">Wunschtermin anfragen</span></div><div class="price"><small>ab</small>1.449 €</div></div>
+  </div></a><a class="card" href="/bergfuehrer-demo/touren/alpenueberquerung-oberstdorf-meran/" data-reveal>
+  <div class="card__img"><img src="/bergfuehrer-demo/img/t/alpenueberquerung-oberstdorf-meran-0s.webp" alt="" loading="lazy" width="760" height="570"><span class="card__tag">Alpenüberquerung</span></div>
+  <div class="card__body"><h3>Alpen­über­querung Oberstdorf – Meran</h3>
+    <div class="card__meta"><span>7 Tage</span><span>Deutschland</span><span><span class="peaks" role="img" aria-label="Schwierigkeit 2 von 5"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></span></span></div>
+    <div class="card__foot"><div class="card__next">Termine<b>In Planung</b><span class="seat seat--none">Wunschtermin anfragen</span></div><div class="price"><small>ab</small>1.515 €</div></div>
+  </div></a><a class="card" href="/bergfuehrer-demo/touren/alpenueberquerung-zillertaldurchquerung/" data-reveal>
+  <div class="card__img"><img src="/bergfuehrer-demo/img/t/alpenueberquerung-zillertaldurchquerung-0s.webp" alt="" loading="lazy" width="760" height="570"><span class="card__tag">Alpenüberquerung</span></div>
+  <div class="card__body"><h3>Zillertal-Durchquerung auf dem Berliner Höhenweg</h3>
+    <div class="card__meta"><span>6 Tage</span><span>Österreich</span><span><span class="peaks" role="img" aria-label="Schwierigkeit 5 von 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></span></div>
+    <div class="card__foot"><div class="card__next">Termine<b>In Planung</b><span class="seat seat--none">Wunschtermin anfragen</span></div><div class="price"><small>ab</small>1.049 €</div></div>
+  </div></a><a class="card" href="/bergfuehrer-demo/touren/alpinkletteraufbaukurs-karwendel/" data-reveal>
+  <div class="card__img"><img src="/bergfuehrer-demo/img/t/alpinkletterbasiskurs-arco-grundkurs-0s.webp" alt="" loading="lazy" width="760" height="570"><span class="card__tag">Klettern</span></div>
+  <div class="card__body"><h3>Alpinkletteraufbaukurs im Karwendel</h3>
+    <div class="card__meta"><span>3 Tage</span><span>Deutschland</span><span><span class="peaks" role="img" aria-label="Schwierigkeit 3 von 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span></span></div>
+    <div class="card__foot"><div class="card__next">Termine<b>In Planung</b><span class="seat seat--none">Wunschtermin anfragen</span></div><div class="price"><small>ab</small>498 €</div></div>
+  </div></a><a class="card" href="/bergfuehrer-demo/touren/alpinkletterkurs-garmisch/" data-reveal>
+  <div class="card__img"><img src="/bergfuehrer-demo/img/t/alpinkletterkurs-garmisch-0s.webp" alt="" loading="lazy" width="760" height="570"><span class="card__tag">Klettern</span></div>
+  <div class="card__body"><h3>Alpinkletterkurs in Garmisch</h3>
+    <div class="card__meta"><span></span><span></span></div>
+    <div class="card__foot"><div class="card__next">Termine<b>In Planung</b><span class="seat seat--none">Wunschtermin anfragen</span></div><div class="price"><small>ab</small>auf Anfrage</div></div>
+  </div></a><a class="card" href="/bergfuehrer-demo/touren/alpinklettern-dolomiten/" data-reveal>
+  <div class="card__img"><img src="/bergfuehrer-demo/img/t/alpinklettern-dolomiten-0s.webp" alt="" loading="lazy" width="760" height="570"><span class="card__tag">Wandern</span></div>
+  <div class="card__body"><h3>Alpinklettern in den Dolomiten</h3>
+    <div class="card__meta"><span></span><span></span></div>
+    <div class="card__foot"><div class="card__next">Termine<b>In Planung</b><span class="seat seat--none">Wunschtermin anfragen</span></div><div class="price"><small>ab</small>auf Anfrage</div></div>
+  </div></a><a class="card" href="/bergfuehrer-demo/touren/alta-via-del-granito/" data-reveal>
+  <div class="card__img"><img src="/bergfuehrer-demo/img/t/alta-via-del-granito-0s.webp" alt="" loading="lazy" width="760" height="570"><span class="card__tag">Hüttentouren</span></div>
+  <div class="card__body"><h3>Alta via del Granito – Der Hochweg des Granits</h3>
+    <div class="card__meta"><span>3 Tage</span><span>Dolomiten</span><span><span class="peaks" role="img" aria-label="Schwierigkeit 3 von 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span></span></div>
+    <div class="card__foot"><div class="card__next">Termine<b>In Planung</b><span class="seat seat--none">Wunschtermin anfragen</span></div><div class="price"><small>ab</small>469 €</div></div>
+  </div></a><a class="card" href="/bergfuehrer-demo/touren/blassengrat-hochblassen/" data-reveal>
+  <div class="card__img"><img src="/bergfuehrer-demo/img/t/blassengrat-hochblassen-0s.webp" alt="" loading="lazy" width="760" height="570"><span class="card__tag">Zugspitze</span></div>
+  <div class="card__body"><h3>Über den Blassengrat zum Hochblassen – Einsame Traumtour im Wetterstein</h3>
+    <div class="card__meta"><span>1 Tag</span><span>Deutschland</span><span><span class="peaks" role="img" aria-label="Schwierigkeit 5 von 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></span></div>
+    <div class="card__foot"><div class="card__next">Termine<b>In Planung</b><span class="seat seat--none">Wunschtermin anfragen</span></div><div class="price"><small>ab</small>739 €</div></div>
+  </div></a><a class="card" href="/bergfuehrer-demo/touren/eisklettern-mixedklettern/" data-reveal>
+  <div class="card__img"><img src="/bergfuehrer-demo/img/t/eisklettern-mixedklettern-0s.webp" alt="" loading="lazy" width="760" height="570"><span class="card__tag">Eisklettern</span></div>
+  <div class="card__body"><h3>Eisklettern &amp; Mixedklettern in Bayern und den Alpen</h3>
+    <div class="card__meta"><span>1 Tag</span><span>Deutschland</span><span><span class="peaks" role="img" aria-label="Schwierigkeit 4 von 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span></span></div>
+    <div class="card__foot"><div class="card__next">Termine<b>In Planung</b><span class="seat seat--none">Wunschtermin anfragen</span></div><div class="price"><small>ab</small>650 €</div></div>
+  </div></a><a class="card" href="/bergfuehrer-demo/touren/fuehrung-ehrwalder-sonnenspitze/" data-reveal>
+  <div class="card__img"><img src="/bergfuehrer-demo/img/t/fuehrung-ehrwalder-sonnenspitze-0s.webp" alt="" loading="lazy" width="760" height="570"><span class="card__tag">Führungen</span></div>
+  <div class="card__body"><h3>Führung Ehrwalder Sonnenspitze</h3>
+    <div class="card__meta"><span>1 Tag</span><span>Österreich</span><span><span class="peaks" role="img" aria-label="Schwierigkeit 5 von 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></span></div>
+    <div class="card__foot"><div class="card__next">Termine<b>In Planung</b><span class="seat seat--none">Wunschtermin anfragen</span></div><div class="price"><small>ab</small>650 €</div></div>
+  </div></a><a class="card" href="/bergfuehrer-demo/touren/fuehrung-eisenzeit-zugspitze/" data-reveal>
+  <div class="card__img"><img src="/bergfuehrer-demo/img/t/fuehrung-eisenzeit-zugspitze-0s.webp" alt="" loading="lazy" width="760" height="570"><span class="card__tag">Zugspitze</span></div>
+  <div class="card__body"><h3>Eisenzeit – die „neue“ Route auf die Zugspitze</h3>
+    <div class="card__meta"><span>1 Tag</span><span>Deutschland</span><span><span class="peaks" role="img" aria-label="Schwierigkeit 5 von 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></span></div>
+    <div class="card__foot"><div class="card__next">Termine<b>In Planung</b><span class="seat seat--none">Wunschtermin anfragen</span></div><div class="price"><small>ab</small>375 €</div></div>
+  </div></a><a class="card" href="/bergfuehrer-demo/touren/fuehrung-jubilaeumsgrat/" data-reveal>
+  <div class="card__img"><img src="/bergfuehrer-demo/img/t/fuehrung-jubilaeumsgrat-0s.webp" alt="" loading="lazy" width="760" height="570"><span class="card__tag">Zugspitze</span></div>
+  <div class="card__body"><h3>Jubiläumsgrat Führung mit Bergführer</h3>
+    <div class="card__meta"><span>1 Tag</span><span>Deutschland</span><span><span class="peaks" role="img" aria-label="Schwierigkeit 5 von 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></span></div>
+    <div class="card__foot"><div class="card__next">Termine<b>In Planung</b><span class="seat seat--none">Wunschtermin anfragen</span></div><div class="price"><small>ab</small>739 €</div></div>
+  </div></a><a class="card" href="/bergfuehrer-demo/touren/fuehrung-watzmann-ostwand/" data-reveal>
+  <div class="card__img"><img src="/bergfuehrer-demo/img/t/fuehrung-watzmann-ostwand-0s.webp" alt="" loading="lazy" width="760" height="570"><span class="card__tag">Führungen</span></div>
+  <div class="card__body"><h3>Watzmann Ostwand – Berchtesgadener Weg</h3>
+    <div class="card__meta"><span>2 Tage</span><span>Deutschland</span><span><span class="peaks" role="img" aria-label="Schwierigkeit 5 von 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></span></div>
+    <div class="card__foot"><div class="card__next">Termine<b>In Planung</b><span class="seat seat--none">Wunschtermin anfragen</span></div><div class="price"><small>ab</small>930 €</div></div>
+  </div></a><a class="card" href="/bergfuehrer-demo/touren/haute-route-sommer/" data-reveal>
+  <div class="card__img"><img src="/bergfuehrer-demo/img/t/haute-route-sommer-0s.webp" alt="" loading="lazy" width="760" height="570"><span class="card__tag">Hochtouren</span></div>
+  <div class="card__body"><h3>Venter Haute Route, Ötztaler Alpen</h3>
+    <div class="card__meta"><span>6 Tage</span><span>Österreich</span><span><span class="peaks" role="img" aria-label="Schwierigkeit 4 von 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span></span></div>
+    <div class="card__foot"><div class="card__next">Termine<b>In Planung</b><span class="seat seat--none">Wunschtermin anfragen</span></div><div class="price"><small>ab</small>880 €</div></div>
+  </div></a><a class="card" href="/bergfuehrer-demo/touren/hochtouren-schweiz-4000er/" data-reveal>
+  <div class="card__img"><img src="/bergfuehrer-demo/img/t/hochtouren-schweiz-4000er-0s.webp" alt="" loading="lazy" width="760" height="570"><span class="card__tag">Hochtouren</span></div>
+  <div class="card__body"><h3>4000er Hochtouren Monte Rosa Schweiz</h3>
+    <div class="card__meta"><span>5 Tage</span><span>Schweiz</span><span><span class="peaks" role="img" aria-label="Schwierigkeit 4 von 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span></span></div>
+    <div class="card__foot"><div class="card__next">Termine<b>In Planung</b><span class="seat seat--none">Wunschtermin anfragen</span></div><div class="price"><small>ab</small>2.420 €</div></div>
+  </div></a><a class="card" href="/bergfuehrer-demo/touren/hochwanner-nordwand/" data-reveal>
+  <div class="card__img"><img src="/bergfuehrer-demo/img/t/hochwanner-nordwand-0s.webp" alt="" loading="lazy" width="760" height="570"><span class="card__tag">Führungen</span></div>
+  <div class="card__body"><h3>Hochwanner Nordwand</h3>
+    <div class="card__meta"><span>2 Tage</span><span>Deutschland</span><span><span class="peaks" role="img" aria-label="Schwierigkeit 5 von 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></span></div>
+    <div class="card__foot"><div class="card__next">Termine<b>In Planung</b><span class="seat seat--none">Wunschtermin anfragen</span></div><div class="price"><small>ab</small>890 €</div></div>
+  </div></a><a class="card" href="/bergfuehrer-demo/touren/ista-lawinenkurs/" data-reveal>
+  <div class="card__img"><img src="/bergfuehrer-demo/img/t/ista-lawinenkurs-0s.webp" alt="" loading="lazy" width="760" height="570"><span class="card__tag">Lawinenkurs</span></div>
+  <div class="card__body"><h3>Lawinenkurse und LVS-Training in Garmisch</h3>
+    <div class="card__meta"><span></span><span></span></div>
+    <div class="card__foot"><div class="card__next">Termine<b>In Planung</b><span class="seat seat--none">Wunschtermin anfragen</span></div><div class="price"><small>ab</small>auf Anfrage</div></div>
+  </div></a><a class="card" href="/bergfuehrer-demo/touren/karnischer-hoehenweg/" data-reveal>
+  <div class="card__img"><img src="/bergfuehrer-demo/img/t/karnischer-hoehenweg-0s.webp" alt="" loading="lazy" width="760" height="570"><span class="card__tag">Wandern</span></div>
+  <div class="card__body"><h3>Karnischer Höhenweg</h3>
+    <div class="card__meta"><span>6 Tage</span><span>Italien</span><span><span class="peaks" role="img" aria-label="Schwierigkeit 3 von 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span></span></div>
+    <div class="card__foot"><div class="card__next">Termine<b>In Planung</b><span class="seat seat--none">Wunschtermin anfragen</span></div><div class="price"><small>ab</small>1.289 €</div></div>
+  </div></a><a class="card" href="/bergfuehrer-demo/touren/kletterfuehrung-grosser-illing-klettern-einsteiger/" data-reveal>
+  <div class="card__img"><img src="/bergfuehrer-demo/img/t/kletterfuehrung-grosser-illing-klettern-einsteiger-0s.webp" alt="" loading="lazy" width="760" height="570"><span class="card__tag">Führungen</span></div>
+  <div class="card__body"><h3>Kletterführung Großer Illing Südwestkante in Ohlstadt</h3>
+    <div class="card__meta"><span>1 Tag</span><span>Deutschland</span><span><span class="peaks" role="img" aria-label="Schwierigkeit 2 von 5"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></span></span></div>
+    <div class="card__foot"><div class="card__next">Termine<b>In Planung</b><span class="seat seat--none">Wunschtermin anfragen</span></div><div class="price"><small>ab</small>600 €</div></div>
+  </div></a><a class="card" href="/bergfuehrer-demo/touren/klettersteig-mauerlaeufer-alpspitze-garmisch/" data-reveal>
+  <div class="card__img"><img src="/bergfuehrer-demo/img/t/klettersteig-mauerlaeufer-alpspitze-garmisch-0s.webp" alt="" loading="lazy" width="760" height="570"><span class="card__tag">Klettersteig</span></div>
+  <div class="card__body"><h3>Mauerläufer-Klettersteig Alpspitzgebiet</h3>
+    <div class="card__meta"><span></span><span></span></div>
+    <div class="card__foot"><div class="card__next">Termine<b>In Planung</b><span class="seat seat--none">Wunschtermin anfragen</span></div><div class="price"><small>ab</small>auf Anfrage</div></div>
+  </div></a><a class="card" href="/bergfuehrer-demo/touren/klettersteig-tegelberg-tegelbergklettersteig/" data-reveal>
+  <div class="card__img"><img src="/bergfuehrer-demo/img/t/klettersteig-tegelberg-tegelbergklettersteig-0s.webp" alt="" loading="lazy" width="760" height="570"><span class="card__tag">Klettersteig</span></div>
+  <div class="card__body"><h3>TEGELBERGSTEIG – Klettersteigtour in Schwangau</h3>
+    <div class="card__meta"><span>1 Tag</span><span>Deutschland</span><span><span class="peaks" role="img" aria-label="Schwierigkeit 3 von 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span></span></div>
+    <div class="card__foot"><div class="card__next">Termine<b>In Planung</b><span class="seat seat--none">Wunschtermin anfragen</span></div><div class="price"><small>ab</small>129 €</div></div>
+  </div></a><a class="card" href="/bergfuehrer-demo/touren/klettersteigrunde-wetterstein-a-z/" data-reveal>
+  <div class="card__img"><img src="/bergfuehrer-demo/img/t/klettersteigrunde-wetterstein-a-z-0s.webp" alt="" loading="lazy" width="760" height="570"><span class="card__tag">Klettersteig</span></div>
+  <div class="card__body"><h3>Klettersteigrunde Wetterstein A-Z</h3>
+    <div class="card__meta"><span>3 Tage</span><span>Deutschland</span><span><span class="peaks" role="img" aria-label="Schwierigkeit 3 von 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span></span></div>
+    <div class="card__foot"><div class="card__next">Termine<b>In Planung</b><span class="seat seat--none">Wunschtermin anfragen</span></div><div class="price"><small>ab</small>390 €</div></div>
+  </div></a><a class="card" href="/bergfuehrer-demo/touren/leicht-wandern-spitzenwanderweg-2/" data-reveal>
+  <div class="card__img"><img src="/bergfuehrer-demo/img/t/leicht-wandern-spitzenwanderweg-2-0s.webp" alt="" loading="lazy" width="760" height="570"><span class="card__tag">Wandern</span></div>
+  <div class="card__body"><h3>Spitzenwanderweg Zugspitzregion Werdenfelserland</h3>
+    <div class="card__meta"><span>6 Tage</span><span>Deutschland</span><span><span class="peaks" role="img" aria-label="Schwierigkeit 1 von 5"><i class="on"></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i></span></span></div>
+    <div class="card__foot"><div class="card__next">Termine<b>In Planung</b><span class="seat seat--none">Wunschtermin anfragen</span></div><div class="price"><small>ab</small>1.290 €</div></div>
+  </div></a><a class="card" href="/bergfuehrer-demo/touren/neue-welt-freerideabfahrt-zugspitze/" data-reveal>
+  <div class="card__img"><img src="/bergfuehrer-demo/img/t/neue-welt-freerideabfahrt-zugspitze-0s.webp" alt="" loading="lazy" width="760" height="570"><span class="card__tag">Freeride</span></div>
+  <div class="card__body"><h3>„Neue Welt“</h3>
+    <div class="card__meta"><span>1 Tag</span><span>Deutschland</span><span><span class="peaks" role="img" aria-label="Schwierigkeit 5 von 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></span></div>
+    <div class="card__foot"><div class="card__next">Termine<b>In Planung</b><span class="seat seat--none">Wunschtermin anfragen</span></div><div class="price"><small>ab</small>650 €</div></div>
+  </div></a><a class="card" href="/bergfuehrer-demo/touren/paznauner-hoehenweg/" data-reveal>
+  <div class="card__img"><img src="/bergfuehrer-demo/img/t/paznauner-hoehenweg-0s.webp" alt="" loading="lazy" width="760" height="570"><span class="card__tag">Wandern</span></div>
+  <div class="card__body"><h3>Paznauner Höhenweg</h3>
+    <div class="card__meta"><span>6 Tage</span><span>Österreich</span><span><span class="peaks" role="img" aria-label="Schwierigkeit 2 von 5"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></span></span></div>
+    <div class="card__foot"><div class="card__next">Termine<b>In Planung</b><span class="seat seat--none">Wunschtermin anfragen</span></div><div class="price"><small>ab</small>1.589 €</div></div>
+  </div></a><a class="card" href="/bergfuehrer-demo/touren/private-fuehrungen/" data-reveal>
+  <div class="card__img"><img src="/bergfuehrer-demo/img/t/private-fuehrungen-0s.webp" alt="" loading="lazy" width="760" height="570"><span class="card__tag">Klettern</span></div>
+  <div class="card__body"><h3>Private Führungen und Kurse mit Bergfüher/in</h3>
+    <div class="card__meta"><span></span><span></span></div>
+    <div class="card__foot"><div class="card__next">Termine<b>In Planung</b><span class="seat seat--none">Wunschtermin anfragen</span></div><div class="price"><small>ab</small>650 €</div></div>
+  </div></a><a class="card" href="/bergfuehrer-demo/touren/schneeschuhwandern-bayern-drei-seen-tour/" data-reveal>
+  <div class="card__img"><img src="/bergfuehrer-demo/img/t/schneeschuhwandern-bayern-drei-seen-tour-0s.webp" alt="" loading="lazy" width="760" height="570"><span class="card__tag">Schneeschuh</span></div>
+  <div class="card__body"><h3>Schneeschuhwanderung Drei Seen Tour Bayern</h3>
+    <div class="card__meta"><span>3 Tage</span><span>Deutschland</span><span><span class="peaks" role="img" aria-label="Schwierigkeit 1 von 5"><i class="on"></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i></span></span></div>
+    <div class="card__foot"><div class="card__next">Termine<b>In Planung</b><span class="seat seat--none">Wunschtermin anfragen</span></div><div class="price"><small>ab</small>510 €</div></div>
+  </div></a><a class="card" href="/bergfuehrer-demo/touren/schneeschuhwandern-karwendel/" data-reveal>
+  <div class="card__img"><img src="/bergfuehrer-demo/img/t/schneeschuhwandern-karwendel-0s.webp" alt="" loading="lazy" width="760" height="570"><span class="card__tag">Schneeschuh</span></div>
+  <div class="card__body"><h3>Schneeschuhwandern im Naturpark Karwendel</h3>
+    <div class="card__meta"><span>4 Tage</span><span>Deutschland</span><span><span class="peaks" role="img" aria-label="Schwierigkeit 1 von 5"><i class="on"></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i></span></span></div>
+    <div class="card__foot"><div class="card__next">Termine<b>In Planung</b><span class="seat seat--none">Wunschtermin anfragen</span></div><div class="price"><small>ab</small>655 €</div></div>
+  </div></a><a class="card" href="/bergfuehrer-demo/touren/skidurchquerung-norwegen-hjorundfjord-haute-route/" data-reveal>
+  <div class="card__img"><img src="/bergfuehrer-demo/img/t/skidurchquerung-norwegen-hjorundfjord-haute-route-0s.webp" alt="" loading="lazy" width="760" height="570"><span class="card__tag">Skitouren</span></div>
+  <div class="card__body"><h3>Skidurchquerung in Norwegen</h3>
+    <div class="card__meta"><span>8 Tage</span><span>Norwegen</span><span><span class="peaks" role="img" aria-label="Schwierigkeit 3 von 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span></span></div>
+    <div class="card__foot"><div class="card__next">Termine<b>In Planung</b><span class="seat seat--none">Wunschtermin anfragen</span></div><div class="price"><small>ab</small>3.225 €</div></div>
+  </div></a><a class="card" href="/bergfuehrer-demo/touren/skitour-aetna/" data-reveal>
+  <div class="card__img"><img src="/bergfuehrer-demo/img/t/skitour-aetna-0s.webp" alt="" loading="lazy" width="760" height="570"><span class="card__tag">Skitourenreisen</span></div>
+  <div class="card__body"><h3>Skitour Ätna – Sizilien Skibesteigung des Vulkan Ätna</h3>
+    <div class="card__meta"><span>4 Tage</span><span>Italien</span><span><span class="peaks" role="img" aria-label="Schwierigkeit 2 von 5"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></span></span></div>
+    <div class="card__foot"><div class="card__next">Termine<b>In Planung</b><span class="seat seat--none">Wunschtermin anfragen</span></div><div class="price"><small>ab</small>890 €</div></div>
+  </div></a><a class="card" href="/bergfuehrer-demo/touren/skitouren-defereggental-genusstouren/" data-reveal>
+  <div class="card__img"><img src="/bergfuehrer-demo/img/t/skitouren-defereggental-genusstouren-0s.webp" alt="" loading="lazy" width="760" height="570"><span class="card__tag">Skitouren</span></div>
+  <div class="card__body"><h3>Skitouren Defereggental Osttirol</h3>
+    <div class="card__meta"><span>6 Tage</span><span>Österreich</span><span><span class="peaks" role="img" aria-label="Schwierigkeit 2 von 5"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></span></span></div>
+    <div class="card__foot"><div class="card__next">Termine<b>In Planung</b><span class="seat seat--none">Wunschtermin anfragen</span></div><div class="price"><small>ab</small>1.649 €</div></div>
+  </div></a><a class="card" href="/bergfuehrer-demo/touren/skitouren-in-island/" data-reveal>
+  <div class="card__img"><img src="/bergfuehrer-demo/img/t/skitouren-in-island-0s.webp" alt="" loading="lazy" width="760" height="570"><span class="card__tag">Skitouren</span></div>
+  <div class="card__body"><h3>Island-Dalvik Skitouren</h3>
+    <div class="card__meta"><span>7 Tage</span><span>Island</span><span><span class="peaks" role="img" aria-label="Schwierigkeit 2 von 5"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></span></span></div>
+    <div class="card__foot"><div class="card__next">Termine<b>In Planung</b><span class="seat seat--none">Wunschtermin anfragen</span></div><div class="price"><small>ab</small>2.299 €</div></div>
+  </div></a><a class="card" href="/bergfuehrer-demo/touren/skitouren-island-siglufjoerdur/" data-reveal>
+  <div class="card__img"><img src="/bergfuehrer-demo/img/t/skitouren-island-siglufjoerdur-0s.webp" alt="" loading="lazy" width="760" height="570"><span class="card__tag">Skitouren</span></div>
+  <div class="card__body"><h3>Skitouren auf Island mit 4* Hotelkomfort</h3>
+    <div class="card__meta"><span>8 Tage</span><span>Island</span><span><span class="peaks" role="img" aria-label="Schwierigkeit 2 von 5"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></span></span></div>
+    <div class="card__foot"><div class="card__next">Termine<b>In Planung</b><span class="seat seat--none">Wunschtermin anfragen</span></div><div class="price"><small>ab</small>2.795 €</div></div>
+  </div></a><a class="card" href="/bergfuehrer-demo/touren/skitouren-japan-hokkaido/" data-reveal>
+  <div class="card__img"><img src="/bergfuehrer-demo/img/t/skitouren-japan-hokkaido-0s.webp" alt="" loading="lazy" width="760" height="570"><span class="card__tag">Zugspitze</span></div>
+  <div class="card__body"><h3>Japans besten Pulver auf Tourenski erleben</h3>
+    <div class="card__meta"><span>9 Tage</span><span>Japan</span><span><span class="peaks" role="img" aria-label="Schwierigkeit 3 von 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span></span></div>
+    <div class="card__foot"><div class="card__next">Termine<b>In Planung</b><span class="seat seat--none">Wunschtermin anfragen</span></div><div class="price"><small>ab</small>3.999 €</div></div>
+  </div></a><a class="card" href="/bergfuehrer-demo/touren/skitouren-lofoten-norwegen/" data-reveal>
+  <div class="card__img"><img src="/bergfuehrer-demo/img/t/skitouren-lofoten-norwegen-0s.webp" alt="" loading="lazy" width="760" height="570"><span class="card__tag">Skitouren</span></div>
+  <div class="card__body"><h3>Skitouren auf den Lofoten Norwegen</h3>
+    <div class="card__meta"><span>8 Tage</span><span>Norwegen</span><span><span class="peaks" role="img" aria-label="Schwierigkeit 3 von 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span></span></div>
+    <div class="card__foot"><div class="card__next">Termine<b>In Planung</b><span class="seat seat--none">Wunschtermin anfragen</span></div><div class="price"><small>ab</small>2.899 €</div></div>
+  </div></a><a class="card" href="/bergfuehrer-demo/touren/skitouren-marokko-toubkal/" data-reveal>
+  <div class="card__img"><img src="/bergfuehrer-demo/img/t/skitouren-marokko-toubkal-0s.webp" alt="" loading="lazy" width="760" height="570"><span class="card__tag">Zugspitze</span></div>
+  <div class="card__body"><h3>Skitouren in Marokko</h3>
+    <div class="card__meta"><span>8 Tage</span><span>Marokko</span><span><span class="peaks" role="img" aria-label="Schwierigkeit 3 von 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span></span></div>
+    <div class="card__foot"><div class="card__next">Termine<b>In Planung</b><span class="seat seat--none">Wunschtermin anfragen</span></div><div class="price"><small>ab</small>1.590 €</div></div>
+  </div></a><a class="card" href="/bergfuehrer-demo/touren/skitouren-norwegen-vom-schiff/" data-reveal>
+  <div class="card__img"><img src="/bergfuehrer-demo/img/t/skitouren-norwegen-vom-schiff-0s.webp" alt="" loading="lazy" width="760" height="570"><span class="card__tag">Skitouren</span></div>
+  <div class="card__body"><h3>Skitouren in Norwegen vom Schiff</h3>
+    <div class="card__meta"><span>8 Tage</span><span>Norwegen</span><span><span class="peaks" role="img" aria-label="Schwierigkeit 3 von 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span></span></div>
+    <div class="card__foot"><div class="card__next">Termine<b>In Planung</b><span class="seat seat--none">Wunschtermin anfragen</span></div><div class="price"><small>ab</small>2.849 €</div></div>
+  </div></a><a class="card" href="/bergfuehrer-demo/touren/skitouren-pustertal-sextner-drei-zinnen-dolomiten/" data-reveal>
+  <div class="card__img"><img src="/bergfuehrer-demo/img/t/skitouren-pustertal-sextner-drei-zinnen-dolomiten-0s.webp" alt="" loading="lazy" width="760" height="570"><span class="card__tag">Skitouren</span></div>
+  <div class="card__body"><h3>Skitouren Dolomiten mit 4* Hotelstützpunkt</h3>
+    <div class="card__meta"><span>7 Tage</span><span>Dolomiten</span><span><span class="peaks" role="img" aria-label="Schwierigkeit 2 von 5"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></span></span></div>
+    <div class="card__foot"><div class="card__next">Termine<b>In Planung</b><span class="seat seat--none">Wunschtermin anfragen</span></div><div class="price"><small>ab</small>1.449 €</div></div>
+  </div></a><a class="card" href="/bergfuehrer-demo/touren/skitouren-sierra-nevada-spanien/" data-reveal>
+  <div class="card__img"><img src="/bergfuehrer-demo/img/t/skitouren-sierra-nevada-spanien-0s.webp" alt="" loading="lazy" width="760" height="570"><span class="card__tag">Skitouren</span></div>
+  <div class="card__body"><h3>Skitouren Sierra Nevada – Firn und 3000er in Andalusien</h3>
+    <div class="card__meta"><span>8 Tage</span><span>Sierra Nevada</span><span><span class="peaks" role="img" aria-label="Schwierigkeit 4 von 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span></span></div>
+    <div class="card__foot"><div class="card__next">Termine<b>In Planung</b><span class="seat seat--none">Wunschtermin anfragen</span></div><div class="price"><small>ab</small>2.149 €</div></div>
+  </div></a><a class="card" href="/bergfuehrer-demo/touren/skitouren-spitzbergen-vom-schiff/" data-reveal>
+  <div class="card__img"><img src="/bergfuehrer-demo/img/t/skitouren-spitzbergen-vom-schiff-0s.webp" alt="" loading="lazy" width="760" height="570"><span class="card__tag">Skitouren</span></div>
+  <div class="card__body"><h3>Skitouren Spitzbergen vom Schiff</h3>
+    <div class="card__meta"><span>8 Tage</span><span>Spitzbergen</span><span><span class="peaks" role="img" aria-label="Schwierigkeit 2 von 5"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></span></span></div>
+    <div class="card__foot"><div class="card__next">Termine<b>In Planung</b><span class="seat seat--none">Wunschtermin anfragen</span></div><div class="price"><small>ab</small>5.500 €</div></div>
+  </div></a><a class="card" href="/bergfuehrer-demo/touren/skitouren-swanetien-georgien-kaukasus/" data-reveal>
+  <div class="card__img"><img src="/bergfuehrer-demo/img/t/skitouren-swanetien-georgien-kaukasus-0s.webp" alt="" loading="lazy" width="760" height="570"><span class="card__tag">Zugspitze</span></div>
+  <div class="card__body"><h3>Skitouren in Swanetien – Georgien</h3>
+    <div class="card__meta"><span>10 Tage</span><span>Georgien</span><span><span class="peaks" role="img" aria-label="Schwierigkeit 3 von 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span></span></div>
+    <div class="card__foot"><div class="card__next">Termine<b>In Planung</b><span class="seat seat--none">Wunschtermin anfragen</span></div><div class="price"><small>ab</small>2.750 €</div></div>
+  </div></a><a class="card" href="/bergfuehrer-demo/touren/skitouren-westspitzbergen-mit-segelschiff/" data-reveal>
+  <div class="card__img"><img src="/bergfuehrer-demo/img/t/skitouren-westspitzbergen-mit-segelschiff-0s.webp" alt="" loading="lazy" width="760" height="570"><span class="card__tag">Skitouren</span></div>
+  <div class="card__body"><h3>Skitouren Spitzbergen – Ski &amp; Sail Abenteuer</h3>
+    <div class="card__meta"><span>8 Tage</span><span>Spitzbergen</span><span><span class="peaks" role="img" aria-label="Schwierigkeit 4 von 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span></span></div>
+    <div class="card__foot"><div class="card__next">Termine<b>In Planung</b><span class="seat seat--none">Wunschtermin anfragen</span></div><div class="price"><small>ab</small>3.800 €</div></div>
+  </div></a><a class="card" href="/bergfuehrer-demo/touren/skitourenreise-olymp-griechenland/" data-reveal>
+  <div class="card__img"><img src="/bergfuehrer-demo/img/t/skitourenreise-olymp-griechenland-0s.webp" alt="" loading="lazy" width="760" height="570"><span class="card__tag">Skitouren</span></div>
+  <div class="card__body"><h3>Skitour in Griechenland-Olymp</h3>
+    <div class="card__meta"><span>4 Tage</span><span>Griechenland</span><span><span class="peaks" role="img" aria-label="Schwierigkeit 3 von 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span></span></div>
+    <div class="card__foot"><div class="card__next">Termine<b>In Planung</b><span class="seat seat--none">Wunschtermin anfragen</span></div><div class="price"><small>ab</small>990 €</div></div>
+  </div></a><a class="card" href="/bergfuehrer-demo/touren/speed-alpenueberquerung-garmisch-meran/" data-reveal>
+  <div class="card__img"><img src="/bergfuehrer-demo/img/t/alpenueberquerung-garmisch-meran-0s.webp" alt="" loading="lazy" width="760" height="570"><span class="card__tag">Alpenüberquerung</span></div>
+  <div class="card__body"><h3>Speed-Alpenüberquerung Garmisch – Meran</h3>
+    <div class="card__meta"><span>4 Tage</span><span>Deutschland</span><span><span class="peaks" role="img" aria-label="Schwierigkeit 3 von 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span></span></div>
+    <div class="card__foot"><div class="card__next">Termine<b>In Planung</b><span class="seat seat--none">Wunschtermin anfragen</span></div><div class="price"><small>ab</small>999 €</div></div>
+  </div></a><a class="card" href="/bergfuehrer-demo/touren/stubaier-hoehenweg/" data-reveal>
+  <div class="card__img"><img src="/bergfuehrer-demo/img/t/stubaier-hoehenweg-0s.webp" alt="" loading="lazy" width="760" height="570"><span class="card__tag">Hüttentouren</span></div>
+  <div class="card__body"><h3>Stubaier Höhenweg</h3>
+    <div class="card__meta"><span>8 Tage</span><span>Österreich</span><span><span class="peaks" role="img" aria-label="Schwierigkeit 4 von 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span></span></div>
+    <div class="card__foot"><div class="card__next">Termine<b>In Planung</b><span class="seat seat--none">Wunschtermin anfragen</span></div><div class="price"><small>ab</small>1.599 €</div></div>
+  </div></a><a class="card" href="/bergfuehrer-demo/touren/venedigerhoehenweg-hohe-tauern-wandern/" data-reveal>
+  <div class="card__img"><img src="/bergfuehrer-demo/img/t/venedigerhoehenweg-hohe-tauern-wandern-0s.webp" alt="" loading="lazy" width="760" height="570"><span class="card__tag">Hüttentouren</span></div>
+  <div class="card__body"><h3>Der Venediger Höhenweg</h3>
+    <div class="card__meta"><span>7 Tage</span><span>Österreich</span><span><span class="peaks" role="img" aria-label="Schwierigkeit 3 von 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span></span></div>
+    <div class="card__foot"><div class="card__next">Termine<b>In Planung</b><span class="seat seat--none">Wunschtermin anfragen</span></div><div class="price"><small>ab</small>920 €</div></div>
+  </div></a><a class="card" href="/bergfuehrer-demo/touren/wandern-bayerncross-lenggries-zugspitze/" data-reveal>
+  <div class="card__img"><img src="/bergfuehrer-demo/img/t/wandern-bayerncross-lenggries-zugspitze-0s.webp" alt="" loading="lazy" width="760" height="570"><span class="card__tag">Wandern</span></div>
+  <div class="card__body"><h3>Bayerncross – von Lenggries nach Garmisch auf die Zugspitze mit Hotelkomfort</h3>
+    <div class="card__meta"><span>5 Tage</span><span>Deutschland</span><span><span class="peaks" role="img" aria-label="Schwierigkeit 3 von 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span></span></div>
+    <div class="card__foot"><div class="card__next">Termine<b>In Planung</b><span class="seat seat--none">Wunschtermin anfragen</span></div><div class="price"><small>ab</small>1.290 €</div></div>
+  </div></a><a class="card" href="/bergfuehrer-demo/touren/wandern-karwendelhoehenweg/" data-reveal>
+  <div class="card__img"><img src="/bergfuehrer-demo/img/t/wandern-karwendelhoehenweg-0s.webp" alt="" loading="lazy" width="760" height="570"><span class="card__tag">Hüttentouren</span></div>
+  <div class="card__body"><h3>Der Karwendel-Höhenweg in Tirol</h3>
+    <div class="card__meta"><span>5 Tage</span><span>Österreich</span><span><span class="peaks" role="img" aria-label="Schwierigkeit 4 von 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span></span></div>
+    <div class="card__foot"><div class="card__next">Termine<b>In Planung</b><span class="seat seat--none">Wunschtermin anfragen</span></div><div class="price"><small>ab</small>1.099 €</div></div>
+  </div></a><a class="card" href="/bergfuehrer-demo/touren/wandern-zugspitze-spitzenwanderweg/" data-reveal>
+  <div class="card__img"><img src="/bergfuehrer-demo/img/t/wandern-zugspitze-spitzenwanderweg-0s.webp" alt="" loading="lazy" width="760" height="570"><span class="card__tag">Wandern</span></div>
+  <div class="card__body"><h3>Spitzenwanderweg auf die Zugspitze</h3>
+    <div class="card__meta"><span>5 Tage</span><span>Deutschland</span><span><span class="peaks" role="img" aria-label="Schwierigkeit 2 von 5"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></span></span></div>
+    <div class="card__foot"><div class="card__next">Termine<b>In Planung</b><span class="seat seat--none">Wunschtermin anfragen</span></div><div class="price"><small>ab</small>799 €</div></div>
+  </div></a><a class="card" href="/bergfuehrer-demo/touren/wandern-zugspitze/" data-reveal>
+  <div class="card__img"><img src="/bergfuehrer-demo/img/t/wandern-zugspitze-0s.webp" alt="" loading="lazy" width="760" height="570"><span class="card__tag">Wandern</span></div>
+  <div class="card__body"><h3>Wettersteinrunde mit Zugspitzbesteigung</h3>
+    <div class="card__meta"><span>4 Tage</span><span>Deutschland</span><span><span class="peaks" role="img" aria-label="Schwierigkeit 2 von 5"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></span></span></div>
+    <div class="card__foot"><div class="card__next">Termine<b>In Planung</b><span class="seat seat--none">Wunschtermin anfragen</span></div><div class="price"><small>ab</small>409 €</div></div>
+  </div></a><a class="card" href="/bergfuehrer-demo/touren/wanderwoche-achensee-karwendel/" data-reveal>
+  <div class="card__img"><img src="/bergfuehrer-demo/img/t/wanderwoche-achensee-karwendel-0s.webp" alt="" loading="lazy" width="760" height="570"><span class="card__tag">Wandern</span></div>
+  <div class="card__body"><h3>Wanderwoche am Achensee in Tirol</h3>
+    <div class="card__meta"><span>7 Tage</span><span>Achensee</span><span><span class="peaks" role="img" aria-label="Schwierigkeit 2 von 5"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></span></span></div>
+    <div class="card__foot"><div class="card__next">Termine<b>In Planung</b><span class="seat seat--none">Wunschtermin anfragen</span></div><div class="price"><small>ab</small>1.549 €</div></div>
+  </div></a><a class="card" href="/bergfuehrer-demo/touren/wanderwoche-zugspitzregion/" data-reveal>
+  <div class="card__img"><img src="/bergfuehrer-demo/img/t/wanderwoche-zugspitzregion-0s.webp" alt="" loading="lazy" width="760" height="570"><span class="card__tag">Wandern</span></div>
+  <div class="card__body"><h3>Wanderwoche in der Zugspitzregion</h3>
+    <div class="card__meta"><span>4 Tage</span><span>Deutschland</span><span><span class="peaks" role="img" aria-label="Schwierigkeit 2 von 5"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></span></span></div>
+    <div class="card__foot"><div class="card__next">Termine<b>In Planung</b><span class="seat seat--none">Wunschtermin anfragen</span></div><div class="price"><small>ab</small>260 €</div></div>
+  </div></a><a class="card" href="/bergfuehrer-demo/touren/winterbegehung-jubilaeumsgrat-winterbergsteigen/" data-reveal>
+  <div class="card__img"><img src="/bergfuehrer-demo/img/t/winterbegehung-jubilaeumsgrat-winterbergsteigen-0s.webp" alt="" loading="lazy" width="760" height="570"><span class="card__tag">Winterbergsteigen</span></div>
+  <div class="card__body"><h3>Winterbegehung Jubiläumsgrat</h3>
+    <div class="card__meta"><span>1 Tag</span><span>Deutschland</span><span><span class="peaks" role="img" aria-label="Schwierigkeit 5 von 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></span></div>
+    <div class="card__foot"><div class="card__next">Termine<b>In Planung</b><span class="seat seat--none">Wunschtermin anfragen</span></div><div class="price"><small>ab</small>749 €</div></div>
+  </div></a></div>
+  <p class="empty" data-empty hidden>Keine Tour passt zu allen Filtern. <button type="button" class="link" data-reset style="background:none;border:0;cursor:pointer">Filter zurücksetzen</button></p>
+</div></div>
+</main>
+<footer class="ftr">
+  <div class="ftr__topo" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="ftr__grid">
+      <div><img src="/bergfuehrer-demo/img/brand/logo-light.png" alt="Die Bergführer" width="547" height="122" loading="lazy"><p>Bergschule &amp; Reiseveranstalter<br>Hauptstraße 20 · 82441 Ohlstadt</p><p><a href="tel:+4988416270852">08841 627 08 52</a><br><a href="mailto:info@die-bergfuehrer.de">info@die-bergfuehrer.de</a></p></div>
+      <div><h4>Sommer</h4><ul><li><a href="/bergfuehrer-demo/touren/?kat=Alpenüberquerung">Alpenüberquerung</a></li><li><a href="/bergfuehrer-demo/touren/?kat=Wandern">Wandern</a></li><li><a href="/bergfuehrer-demo/touren/?kat=Hüttentouren">Hüttentouren</a></li><li><a href="/bergfuehrer-demo/touren/?kat=Trekking">Trekking</a></li><li><a href="/bergfuehrer-demo/touren/?kat=Zugspitze">Zugspitze</a></li><li><a href="/bergfuehrer-demo/touren/?kat=Klettersteig">Klettersteig</a></li><li><a href="/bergfuehrer-demo/touren/?kat=Klettern">Klettern</a></li><li><a href="/bergfuehrer-demo/touren/?kat=Hochtouren">Hochtouren</a></li><li><a href="/bergfuehrer-demo/touren/?kat=Führungen">Führungen</a></li></ul></div>
+      <div><h4>Winter</h4><ul><li><a href="/bergfuehrer-demo/touren/?kat=Skitouren">Skitouren</a></li><li><a href="/bergfuehrer-demo/touren/?kat=Skitourenreisen">Skitourenreisen</a></li><li><a href="/bergfuehrer-demo/touren/?kat=Lawinenkurs">Lawinenkurs</a></li><li><a href="/bergfuehrer-demo/touren/?kat=Freeride">Freeride</a></li><li><a href="/bergfuehrer-demo/touren/?kat=Eisklettern">Eisklettern</a></li><li><a href="/bergfuehrer-demo/touren/?kat=Schneeschuh">Schneeschuh</a></li><li><a href="/bergfuehrer-demo/touren/?kat=Winterbergsteigen">Winterbergsteigen</a></li></ul></div>
+      <div><h4>Service</h4><ul><li><a href="/bergfuehrer-demo/touren/?frei=1">Freie Termine</a></li><li><a href="/bergfuehrer-demo/buchen/?portal=1">Kundenportal</a></li><li><a href="https://www.die-bergfuehrer.de/gutschein/" rel="noopener">Gutscheine</a></li><li><a href="https://www.die-bergfuehrer.de/kontakt/agb/" rel="noopener">AGB</a></li><li><a href="https://www.die-bergfuehrer.de/kontakt/impressum/" rel="noopener">Impressum</a></li><li><a href="https://www.die-bergfuehrer.de/kontakt/datenschutzerklaerung/" rel="noopener">Datenschutz</a></li></ul></div>
+    </div>
+    <div class="ftr__base"><span>© Die Bergführer · Demo-Entwurf, nicht die offizielle Website</span><span>Konzept &amp; Gestaltung: FlowState, Wiesbaden</span></div>
+  </div>
+</footer>
+<script src="/bergfuehrer-demo/js/site.js" defer></script><script src="/bergfuehrer-demo/js/finder.js" defer></script>
+</body>
+</html>
