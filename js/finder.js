@@ -5,7 +5,7 @@
   const T = await fetch('/bergfuehrer-demo/data/tours.json').then(r => r.json());
   const by = Object.fromEntries(T.map(t => [t.s, t]));
   const cards = [...res.querySelectorAll('.card')].map(el => {
-    const s = el.getAttribute('href').split('/').filter(Boolean).pop();
+    const s = el.dataset.s;
     const next = el.querySelector('.card__next');
     return { el, t: by[s], next, nextHTML: next ? next.innerHTML : '' };
   }).filter(c => c.t);
@@ -23,6 +23,30 @@
   const chips = [...document.querySelectorAll('.filters .chip')];
   const monat = document.querySelector('[data-f="monat"]'), frei = document.querySelector('[data-f="frei"]'), sort = document.querySelector('[data-sort]');
   const count = document.querySelector('[data-count]'), empty = document.querySelector('[data-empty]');
+  const act = document.querySelector('[data-active]');
+  const chipLabel = (f, v) => { const c = chips.find(x => x.dataset.f === f && x.dataset.v === v); if (!c) return v; const k = c.cloneNode(true); k.querySelectorAll('b').forEach(b => b.remove()); return k.textContent.trim() || c.getAttribute('aria-label') || v; };
+  function pills() {
+    if (!act) return;
+    const L = [];
+    if (st.saison) L.push(['saison', '', chipLabel('saison', st.saison)]);
+    st.kat.forEach(k => L.push(['kat', k, chipLabel('kat', k)]));
+    if (st.monat) L.push(['monat', '', monat.selectedOptions[0] ? monat.selectedOptions[0].textContent : st.monat]);
+    if (st.frei) L.push(['frei', '', 'Freie Plätze']);
+    if (st.dauer) L.push(['dauer', '', chipLabel('dauer', st.dauer)]);
+    if (st.schwer) L.push(['schwer', '', 'Technik bis ' + st.schwer + ' von 5']);
+    if (st.reise) L.push(['reise', '', chipLabel('reise', st.reise)]);
+    act.innerHTML = L.map(([f, v, l]) => `<button type="button" class="pill" data-rm="${f}" data-rv="${v}" aria-label="Filter ${l} entfernen">${l}</button>`).join('') + (L.length > 1 ? '<button type="button" class="pill pill--reset" data-rm="*">Alle löschen</button>' : '');
+    act.hidden = !L.length;
+  }
+  if (act) act.addEventListener('click', e => {
+    const b = e.target.closest('[data-rm]'); if (!b) return;
+    const f = b.dataset.rm;
+    if (f === '*') Object.assign(st, { saison: '', kat: [], monat: '', dauer: '', schwer: '', reise: '', frei: false });
+    else if (f === 'kat') st.kat = st.kat.filter(x => x !== b.dataset.rv);
+    else if (f === 'frei') st.frei = false;
+    else st[f] = '';
+    syncUI(); apply();
+  });
 
   function syncUI() {
     chips.forEach(c => {
@@ -41,7 +65,7 @@
       const t = c.t, deps = depsOf(t);
       let ok = true;
       if (st.saison && t.season !== st.saison) ok = false;
-      if (st.kat.length && !st.kat.includes(t.cat)) ok = false;
+      if (st.kat.length && !st.kat.some(k => (t.cats || []).includes(k))) ok = false;
       if ((st.monat || st.frei) && !deps.length) ok = false;
       if (st.dauer) { const [a, b] = st.dauer.split('-').map(Number); const d = t.days || 1; if (d < a || d > (b || a)) ok = false; }
       if (st.schwer && t.diff && t.diff > +st.schwer) ok = false;
@@ -64,7 +88,9 @@
     rows.forEach(r => { res.appendChild(r.c.el); if (!r.c.el.hidden && window.__reveal) window.__reveal(r.c.el); });
     count.textContent = n;
     count.parentElement.lastChild.textContent = n === 1 ? ' Tour' : ' Touren';
+    const fo = document.querySelector('[data-fopen]'); if (fo) { const k = (st.saison ? 1 : 0) + st.kat.length + (st.monat ? 1 : 0) + (st.frei ? 1 : 0) + (st.dauer ? 1 : 0) + (st.schwer ? 1 : 0) + (st.reise ? 1 : 0); fo.textContent = k ? `Filter (${k})` : 'Filter'; }
     empty.hidden = n > 0;
+    pills();
     const p = new URLSearchParams();
     if (st.saison) p.set('saison', st.saison); if (st.kat.length) p.set('kat', st.kat.join(','));
     if (st.monat) p.set('monat', st.monat); if (st.dauer) p.set('dauer', st.dauer); if (st.schwer) p.set('schwer', st.schwer);
