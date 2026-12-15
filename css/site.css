@@ -978,3 +978,6 @@ details.more[open] > summary { margin-bottom: 2rem; }
 @media (max-width: 1320px) { .hdr__tel span:not(:first-child), .hdr__tel { font-size: .9rem; } .hdr nav a[href$="/kontakt/"] { display: none; } }
 @media (max-width: 1200px) { .nav__btn, .hdr nav .nav__a { padding: 0 .4rem; font-size: .92rem; } .hdr__tel { display: none; } }
 .favcount:empty { display: none; }
+.fland { margin-top: .7rem; padding: .7rem 0 0 .8rem; border-left: 2px solid var(--y); }
+.fland[hidden] { display: none; }
+.fland > span { display: block; font: 600 .72rem/1 var(--f-text); letter-spacing: .12em; text-transform: uppercase; color: var(--muted); margin-bottom: .5rem; }

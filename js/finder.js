@@ -53,10 +53,12 @@
       const f = c.dataset.f, v = c.dataset.v;
       c.setAttribute('aria-pressed', f === 'kat' ? st.kat.includes(v) : (st[f] || '') === v);
     });
-    chips.filter(c => c.dataset.f === 'kat').forEach(c => {
-      const act = st.kat.includes(c.dataset.v);
-      c.hidden = !act && ('xtra' in c.dataset || (!!st.saison && c.dataset.season !== st.saison));
+    const lands = chips.filter(c => 'land' in c.dataset).map(c => c.dataset.v);
+    chips.filter(c => c.dataset.f === 'kat' && !('land' in c.dataset)).forEach(c => {
+      c.hidden = !st.kat.includes(c.dataset.v) && !!st.saison && c.dataset.season !== st.saison;
     });
+    const lw = document.querySelector('[data-landwrap]');
+    if (lw) lw.hidden = !(st.kat.includes('skitourenreisen') || st.reise === 'ausland' || st.kat.some(k => lands.includes(k)));
     monat.value = st.monat; frei.checked = st.frei; sort.value = st.sort;
   }
 
