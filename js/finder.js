@@ -53,6 +53,10 @@
       const f = c.dataset.f, v = c.dataset.v;
       c.setAttribute('aria-pressed', f === 'kat' ? st.kat.includes(v) : (st[f] || '') === v);
     });
+    chips.filter(c => c.dataset.f === 'kat').forEach(c => {
+      const act = st.kat.includes(c.dataset.v);
+      c.hidden = !act && ('xtra' in c.dataset || (!!st.saison && c.dataset.season !== st.saison));
+    });
     monat.value = st.monat; frei.checked = st.frei; sort.value = st.sort;
   }
 
@@ -83,7 +87,7 @@
       const first = (deps[0] || t.deps.find(d => d.n > 0) || {}).a || '9999';
       return { c, first };
     });
-    const key = { next: r => r.first, price: r => r.c.t.price ?? 1e9, '-price': r => -(r.c.t.price ?? -1), days: r => r.c.t.days || 0 }[st.sort] || (r => r.first);
+    const key = { next: r => r.first, price: r => r.c.t.price ?? 1e9, '-price': r => -(r.c.t.price ?? -1), days: r => r.c.t.days || 0, diff: r => (r.c.t.diff || 9) * 1e4 + (r.c.t.fit || 0), '-diff': r => -((r.c.t.diff || 0) * 1e4 + (r.c.t.fit || 0)) }[st.sort] || (r => r.first);
     rows.sort((a, b) => { const x = key(a), y = key(b); return x < y ? -1 : x > y ? 1 : 0; });
     rows.forEach(r => { res.appendChild(r.c.el); if (!r.c.el.hidden && window.__reveal) window.__reveal(r.c.el); });
     count.textContent = n;

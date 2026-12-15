@@ -74,19 +74,19 @@
   items.forEach(i => {
     const btn = i.querySelector('.nav__btn');
     btn.addEventListener('click', e => { e.stopPropagation(); const on = !i.classList.contains('open'); close(i); i.classList.toggle('open', on); btn.setAttribute('aria-expanded', on); });
-    if (matchMedia('(hover: hover)').matches) {
-      let t;
-      i.addEventListener('mouseenter', () => { clearTimeout(t); t = setTimeout(() => { close(i); i.classList.add('open'); btn.setAttribute('aria-expanded', 'true'); }, 90); });
-      i.addEventListener('mouseleave', () => { clearTimeout(t); t = setTimeout(() => { i.classList.remove('open'); btn.setAttribute('aria-expanded', 'false'); }, 180); });
-    }
   });
   document.addEventListener('click', e => { if (!e.target.closest('.nav__item')) close(); });
   addEventListener('keydown', e => { if (e.key === 'Escape') close(); });
   // aktiver Hauptpunkt
-  const p = location.pathname;
-  document.querySelectorAll('.hdr nav .nav__a').forEach(a => { if (p.startsWith(a.getAttribute('href'))) a.setAttribute('aria-current', 'page'); });
-  const sect = ['/bergfuehrer-demo/sommer/', '/bergfuehrer-demo/winter/', '/bergfuehrer-demo/skitourenreisen/', '/bergfuehrer-demo/touren/'].some(x => p.startsWith(x));
-  if (sect && items[0]) items[0].querySelector('.nav__btn').classList.add('is-cur');
+  const p = location.pathname, qs = location.search;
+  const SECT = { 'saison=sommer': '/bergfuehrer-demo/sommer/', 'saison=winter': '/bergfuehrer-demo/winter/', 'reise=ausland': '/bergfuehrer-demo/skitourenreisen/' };
+  document.querySelectorAll('.hdr nav .nav__a, .drawer [data-tn]').forEach(a => {
+    const [hp, hq] = a.getAttribute('href').split('?');
+    let on;
+    if (a.hasAttribute('data-tn')) on = hq ? (p === hp && qs.includes(hq)) || p.includes(SECT[hq]) : p.startsWith(hp) && !/[?&](saison|reise)=/.test(qs);
+    else on = p.startsWith(hp);
+    if (on) a.setAttribute('aria-current', 'page');
+  });
 
   // Merkliste (nur im Browser gespeichert)
   const KEY = 'bf-merkliste';

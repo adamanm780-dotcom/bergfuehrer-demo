@@ -970,3 +970,11 @@ details.more[open] > summary { margin-bottom: 2rem; }
 .factive[hidden] { display: none; }
 .hdr .mega__grid { display: grid; align-items: start; justify-content: stretch; height: auto; }
 @media (max-width: 1080px) { .hdr .mega__grid { grid-template-columns: 1fr 1fr; } }
+/* Schlanke Navigation (16.12.): Tourlinks direkt zur Tourenliste */
+.nav__btn, .hdr nav .nav__a { white-space: nowrap; }
+.hdr nav { flex-wrap: nowrap; }
+.nav__item--sm .drop { min-width: 15rem; }
+@media (max-width: 1440px) { .nav__btn, .hdr nav .nav__a { padding: 0 .55rem; font-size: .98rem; letter-spacing: .04em; } .nav__btn::after, .hdr nav .nav__a::after { left: .55rem; right: .55rem; } }
+@media (max-width: 1320px) { .hdr__tel span:not(:first-child), .hdr__tel { font-size: .9rem; } .hdr nav a[href$="/kontakt/"] { display: none; } }
+@media (max-width: 1200px) { .nav__btn, .hdr nav .nav__a { padding: 0 .4rem; font-size: .92rem; } .hdr__tel { display: none; } }
+.favcount:empty { display: none; }
